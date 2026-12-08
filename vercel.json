@@ -39,7 +39,8 @@
       "preview/home-bureau-blue": false,
       "rollout/home-azure": false,
       "design/explore-guides-azure": false,
-      "design/agenda-local-azure": false
+      "design/agenda-local-azure": false,
+      "design/local-paper-blue": false
     }
   }
 }

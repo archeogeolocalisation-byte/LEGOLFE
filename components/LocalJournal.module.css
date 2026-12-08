@@ -8,7 +8,7 @@
 .placeLinks{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}.placeLinks a{display:inline-block;max-width:100%;font-size:12px;font-weight:800;line-height:1.6;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
 
 /* Shared editorial identity, including monthly editions. */
-.page.page{background:#fff;color:#111;font-family:'LG Bureau Sans',Arial,sans-serif}
+.page.page{background:#f4f5f5;color:#111;font-family:'LG Bureau Sans',Arial,sans-serif}
 .hero{border-color:#ddd}.hero h1{font-family:'LG Bureau Sans',Arial,sans-serif;font-size:clamp(44px,5.3vw,74px);font-weight:600;line-height:1.15;letter-spacing:-.06em;color:#111}
 .hero h1 span{font-family:'LG Bureau Serif',Georgia,serif;font-size:1.2em;line-height:1.1;font-style:italic;font-weight:400;text-transform:none;color:#009fc7}
 .intro{color:#555;font-size:16px}.edition,.stats{font-weight:500;font-size:12px}.stats{border-color:#ddd}.heroGrid{gap:36px}
@@ -16,10 +16,18 @@
 .jump a:first-child,.tabs button[aria-pressed=true]{background:#009fc7;border-color:#009fc7;color:#111}
 .jump a:hover,.tabs button:hover{background:#f3fcff;color:#111;border-color:#00758f}.filters label{font-size:14px;font-weight:500}.filters select{font-size:16px;border-color:#aaa;color:#111}
 .card.card{background:#fff;border-top:2px solid #111;border-bottom:1px solid #ddd;color:#111}.card h3{font-family:'LG Bureau Sans',Arial,sans-serif;font-size:28px;line-height:1.18;font-weight:700;letter-spacing:-.035em}.lead h3{font-size:34px}
-.navy.navy{background:#111;color:#fff;border-color:#555}.navy .summary{color:#ccc}.navy .meta>span{color:#82def2}.sky.sky{background:#fff;border-top-color:#009fc7}
+.navy.navy{background:#111;color:#fff;border-color:#555}.navy .summary{color:#ccc}.navy .meta>span{color:#82def2}.sky.sky{background:#009fc7;color:#111;border-color:#00758f}
 .summary{font-size:16px;color:#555;font-weight:400}.why{font-size:14px;font-weight:500;border-color:#009fc7}.meta,.source,.credit,.cardFoot{font-size:12px}.meta>span{color:#00758f}.cardFoot{font-weight:500;border-color:#ddd}.navy .cardFoot{border-color:#555}
 .sectionHead h2,.feeds h2,.archive h2,.practical h2{font-family:'LG Bureau Serif',Georgia,serif;font-weight:400;font-size:clamp(36px,4vw,54px);line-height:1.1;letter-spacing:-.025em}
 .feeds{background:#fff;border-top:1px solid #ddd}.feed{background:#fff;border-top:2px solid #111;border-bottom:1px solid #ddd}.feed h3{font-weight:700}.feedStatus,.sourceIntro{font-size:14px;color:#555}.feed time,.feed>a{font-size:12px}.feed li a{font-size:16px;font-weight:500}
 .archive{background:#111}.archive p{color:#ccc;font-size:16px}.archive a{border-color:#777;font-weight:500}.archive a[aria-current=page],.archive a:hover{background:#009fc7;border-color:#009fc7;color:#111}.archive a span{font-size:12px}
 .practicalGrid a{border-color:#ddd;background:#fff}.practicalGrid strong{font-weight:700}.practicalGrid span{font-size:16px;color:#555}.back{color:#00758f}.archiveNote{border-color:#009fc7;font-size:14px}
 @media(max-width:600px){.hero h1{font-size:clamp(36px,9vw,54px)}.card h3,.lead h3{font-size:28px}.heroGrid{gap:24px}.copy{padding:22px}}
+
+/* Pool-blue news alternate with white and black cards on the paper ground. */
+.sky .summary,.sky .meta>span{color:#111}
+.sky .why{border-color:#111}
+.sky .cardFoot{border-color:rgb(17 17 17 / .35)}
+.sky .source,.sky .credit{color:#111;opacity:1}
+.sky a:focus-visible{outline-color:#111}
+.feeds{background:#f4f5f5}
