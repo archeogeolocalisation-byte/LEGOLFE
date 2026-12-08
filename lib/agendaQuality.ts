@@ -38,7 +38,8 @@ export function mergeOfficialAgenda(base:GolfeEvent[],official:GolfeEvent[]){
   if(!update)return e;updates.delete(update.id);
   // An unavailable provider can return an older snapshot: retain a newer verified schedule.
   if(e.sourceCheckedAt&&update.sourceCheckedAt&&e.sourceCheckedAt>update.sourceCheckedAt)return e;
-  return {...e,...update,id:e.id,title:e.title,titleFr:e.titleFr,summary:e.summary,summaryFr:e.summaryFr,why:e.why,whyFr:e.whyFr,category:e.category,featured:e.featured,venue:update.venue??e.venue};
+  // A feed omitting status cannot undo an explicitly verified cancellation.
+  return {...e,...update,cancelled:update.cancelled??e.cancelled,id:e.id,title:e.title,titleFr:e.titleFr,summary:e.summary,summaryFr:e.summaryFr,why:e.why,whyFr:e.whyFr,category:e.category,featured:e.featured,venue:update.venue??e.venue};
  });
  return [...merged,...updates.values()];
 }

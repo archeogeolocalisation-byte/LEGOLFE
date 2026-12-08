@@ -33,7 +33,8 @@
       "feature/agenda-show-images": false,
       "feature/local-news-journal": false,
       "feature/local-extra-feeds": false,
-      "design/agenda-category-art": false
+      "design/agenda-category-art": false,
+      "codex/agenda-december-8": false
     }
   }
 }

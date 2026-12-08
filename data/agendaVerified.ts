@@ -270,6 +270,8 @@ export const verifiedNewEvents:GolfeEvent[] = [
     "practicalFr": "Vérifiez l’inscription et le point de rendez-vous auprès de l’organisateur. Horaire annoncé : 14h–16h, sous réserve météo.",
     "source": "https://www.ramatuelle-tourisme.com/fr/animation/nature-et-detente/ramatuelle/ensemble-nettoyons-pampelonne-7517103/",
     "sourceLabel": "Ramatuelle Tourisme",
-    "sourceCheckedAt": "2026-10-03"
+    "sourceCheckedAt": "2026-12-08",
+    "cancelled": true,
+    "eventStatus": "EventCancelled"
   }
 ];
