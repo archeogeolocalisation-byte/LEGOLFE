@@ -1,5 +1,269 @@
 import type {GolfeEvent} from "./events";
 export const additionalAgendaEvents:GolfeEvent[] = [
+  // December edition verified against official sources on 8 December 2026.
+{
+  "id": "ramatuelle-gospel-noel-2026",
+  "titleFr": "Gospel sur le village de Noël",
+  "title": "Gospel at the Christmas village",
+  "start": "2026-12-12",
+  "location": "Ramatuelle",
+  "venue": "Place de l’Ormeau",
+  "category": "music",
+  "summaryFr": "Le quartet Universoul accompagne la soirée du village de Noël.",
+  "summary": "The Universoul gospel quartet performs at the Christmas village.",
+  "whyFr": "Une idée de sortie pour découvrir le Golfe en décembre.",
+  "why": "An idea for discovering the Golfe in December.",
+  "practicalFr": "De 19h à 21h, devant la fontaine ; accès libre, sous réserve météo.",
+  "practical": "19:00–21:00, by the fountain; free admission, weather permitting.",
+  "source": "https://www.ramatuelle-tourisme.com/fr/animation/distractions-et-loisirs/ramatuelle/gospel-sur-le-village-de-noel-8070541/",
+  "sourceLabel": "Ramatuelle Tourisme",
+  "sourceCheckedAt": "2026-12-08",
+  "time": "19:00",
+  "sessions": [
+    {
+      "start": "2026-12-12",
+      "time": "19:00",
+      "endTime": "21:00"
+    }
+  ],
+  "featured": true
+},
+{
+  "id": "ramatuelle-ateliers-noel-2026",
+  "titleFr": "Ateliers créatifs de Noël",
+  "title": "Christmas craft workshops",
+  "start": "2026-12-09",
+  "location": "Ramatuelle",
+  "venue": "Place de l’Ormeau",
+  "category": "family",
+  "summaryFr": "Des ateliers pour les enfants : lettre au Père Noël, décoration, masque, carte de vœux et cadre photo.",
+  "summary": "Children’s workshops include a letter to Santa, decorations, a mask, a greeting card and a photo frame.",
+  "whyFr": "Une idée de sortie pour découvrir le Golfe en décembre.",
+  "why": "An idea for discovering the Golfe in December.",
+  "practicalFr": "9, 16, 21, 28 et 29 décembre, 16h–18h. Gratuit, dès 3 ans, 20 enfants maximum en simultané ; sous réserve météo.",
+  "practical": "9, 16, 21, 28 and 29 December, 16:00–18:00. Free, ages 3+, up to 20 children at a time; weather permitting.",
+  "source": "https://www.ramatuelle-tourisme.com/fr/animation/distractions-et-loisirs/ramatuelle/ateliers-creatifs-de-noel-8070411/",
+  "sourceLabel": "Ramatuelle Tourisme",
+  "sourceCheckedAt": "2026-12-08",
+  "time": "16:00",
+  "sessions": [
+    {
+      "start": "2026-12-09",
+      "time": "16:00",
+      "endTime": "18:00"
+    },
+    {
+      "start": "2026-12-16",
+      "time": "16:00",
+      "endTime": "18:00"
+    },
+    {
+      "start": "2026-12-21",
+      "time": "16:00",
+      "endTime": "18:00"
+    },
+    {
+      "start": "2026-12-28",
+      "time": "16:00",
+      "endTime": "18:00"
+    },
+    {
+      "start": "2026-12-29",
+      "time": "16:00",
+      "endTime": "18:00"
+    }
+  ]
+},
+{
+  "id": "ramatuelle-village-noel-2026",
+  "titleFr": "Noël à Ramatuelle",
+  "title": "Christmas in Ramatuelle",
+  "start": "2026-12-04",
+  "location": "Ramatuelle",
+  "venue": "Place de l’Ormeau",
+  "category": "family",
+  "summaryFr": "Le village accueille ses chalets et animations pour les fêtes.",
+  "summary": "The village hosts festive chalets and Christmas activities.",
+  "whyFr": "Une idée de sortie pour découvrir le Golfe en décembre.",
+  "why": "An idea for discovering the Golfe in December.",
+  "practicalFr": "Du 4 décembre au 3 janvier, 16h–21h30, sauf les 7 et 14 décembre. Accès libre ; sous réserve météo.",
+  "practical": "4 December–3 January, 16:00–21:30, except 7 and 14 December. Free admission; weather permitting.",
+  "source": "https://www.ramatuelle-tourisme.com/fr/animation/distractions-et-loisirs/ramatuelle/noel-a-ramatuelle-8033954/",
+  "sourceLabel": "Ramatuelle Tourisme",
+  "sourceCheckedAt": "2026-12-08",
+  "sessions": [
+    {
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "time": "16:00",
+      "endTime": "21:30"
+    },
+    {
+      "start": "2026-12-08",
+      "end": "2026-12-13",
+      "time": "16:00",
+      "endTime": "21:30"
+    },
+    {
+      "start": "2026-12-15",
+      "end": "2027-01-03",
+      "time": "16:00",
+      "endTime": "21:30"
+    }
+  ]
+},
+{
+  "id": "grimaud-concert-noel-2026",
+  "titleFr": "Concert de Noël à Saint-Michel",
+  "title": "Christmas concert at Saint-Michel",
+  "start": "2026-12-18",
+  "location": "Grimaud",
+  "venue": "Église Saint-Michel",
+  "category": "music",
+  "summaryFr": "Music Live, sous la direction de Barbara Jane, interprète des chants de Noël et du gospel.",
+  "summary": "Music Live, directed by Barbara Jane, performs Christmas songs and gospel.",
+  "whyFr": "Une idée de sortie pour découvrir le Golfe en décembre.",
+  "why": "An idea for discovering the Golfe in December.",
+  "practicalFr": "À 18h, place de l’Église. Tarifs annoncés : adulte 15 €, moins de 12 ans 10 €. Consultez la source pour réserver.",
+  "practical": "18:00, Place de l’Église. Listed prices: adults €15, under 12s €10. Consult the source for booking.",
+  "source": "https://www.grimaud-provence.com/preparez/agenda/tout-lagenda/concert-de-noel-grimaud-fr-6856575/",
+  "sourceLabel": "Grimaud Tourisme",
+  "sourceCheckedAt": "2026-12-08",
+  "time": "18:00"
+},
+{
+  "id": "grimaud-noel-berger-2026",
+  "titleFr": "Noël du Berger et les 13 desserts",
+  "title": "Shepherd’s Christmas and the thirteen desserts",
+  "start": "2026-12-19",
+  "location": "Grimaud",
+  "venue": "Musée du Patrimoine",
+  "category": "culture",
+  "summaryFr": "Une rencontre autour des traditions provençales de Noël et des treize desserts.",
+  "summary": "Discover Provençal Christmas traditions and the thirteen desserts.",
+  "whyFr": "Une idée de sortie pour découvrir le Golfe en décembre.",
+  "why": "An idea for discovering the Golfe in December.",
+  "practicalFr": "Deux rendez-vous à 15h30 et 18h30 ; 591 route Nationale. Entrée libre, réservation obligatoire au 04 22 18 20 90.",
+  "practical": "Two sessions, 15:30 and 18:30; 591 route Nationale. Free admission, booking required on +33 4 22 18 20 90.",
+  "source": "https://www.grimaud-provence.com/preparez/agenda/tout-lagenda/noel-du-berger-et-les-13-desserts-grimaud-fr-4427942/",
+  "sourceLabel": "Grimaud Tourisme",
+  "sourceCheckedAt": "2026-12-08",
+  "time": "15:30",
+  "sessions": [
+    {
+      "start": "2026-12-19",
+      "time": "15:30"
+    },
+    {
+      "start": "2026-12-19",
+      "time": "18:30"
+    }
+  ]
+},
+{
+  "id": "grimaud-ailes-hiver-2026",
+  "titleFr": "Les Ailes d’Hiver au moulin Saint-Roch",
+  "title": "Winter Wings at the Saint-Roch windmill",
+  "start": "2026-12-21",
+  "location": "Grimaud",
+  "venue": "Moulin Saint-Roch",
+  "category": "family",
+  "summaryFr": "Spectacle aérien, animations et feu d’artifice composent cette après-midi festive.",
+  "summary": "An aerial performance, activities and fireworks feature in this festive afternoon.",
+  "whyFr": "Une idée de sortie pour découvrir le Golfe en décembre.",
+  "why": "An idea for discovering the Golfe in December.",
+  "practicalFr": "De 16h30 à 18h30, chemin Saint-Roch ; feu d’artifice à 18h. Accès libre. La fiche signale un site non accessible en fauteuil roulant.",
+  "practical": "16:30–18:30, Chemin Saint-Roch; fireworks at 18:00. Free admission. The listing states that the site is not wheelchair accessible.",
+  "source": "https://www.grimaud-provence.com/preparez/agenda/tout-lagenda/les-ailes-dhiver-feerie-de-noel-au-moulin-grimaud-fr-3018382/",
+  "sourceLabel": "Grimaud Tourisme",
+  "sourceCheckedAt": "2026-12-08",
+  "time": "16:30",
+  "sessions": [
+    {
+      "start": "2026-12-21",
+      "time": "16:30",
+      "endTime": "18:30"
+    }
+  ]
+},
+{
+  "id": "grimaud-marche-noel-bio-2026",
+  "titleFr": "Marché de Noël bio et éthique",
+  "title": "Organic and ethical Christmas market",
+  "start": "2026-12-13",
+  "location": "Grimaud",
+  "venue": "Place de l’Église",
+  "category": "local",
+  "summaryFr": "Producteurs bio, artisans et animations se retrouvent pour un marché de Noël au village.",
+  "summary": "Organic producers, craftspeople and activities come together for a village Christmas market.",
+  "whyFr": "Une idée de sortie pour découvrir le Golfe en décembre.",
+  "why": "An idea for discovering the Golfe in December.",
+  "practicalFr": "À partir de 9h ; accès libre. Annulé en cas de mauvais temps.",
+  "practical": "From 09:00; free admission. Cancelled in bad weather.",
+  "source": "https://www.grimaud-provence.com/preparez/agenda/tout-lagenda/marche-de-noel-bio-et-ethique-grimaud-fr-4569767/",
+  "sourceLabel": "Grimaud Tourisme",
+  "sourceCheckedAt": "2026-12-08",
+  "time": "09:00",
+  "featured": true
+},
+{
+  "id": "maxime-lancement-fetes-2026",
+  "titleFr": "Lancement des festivités de fin d’année",
+  "title": "Opening of the festive season",
+  "start": "2026-12-12",
+  "location": "Sainte-Maxime",
+  "venue": "Boulodrome Prince Bertil",
+  "category": "family",
+  "summaryFr": "Le coup d’envoi des animations de Noël, entre chalets gourmands, patinoire et fête foraine.",
+  "summary": "Christmas activities begin, with food chalets, an ice rink and a funfair.",
+  "whyFr": "Une idée de sortie pour découvrir le Golfe en décembre.",
+  "why": "An idea for discovering the Golfe in December.",
+  "practicalFr": "À 16h30 au boulodrome Prince Bertil ; accès libre.",
+  "practical": "16:30 at the Boulodrome Prince Bertil; free admission.",
+  "source": "https://www.sainte-maxime.com/agenda/lancement-des-festivites-de-fin-dannee-sainte-maxime-fr-6852801/",
+  "sourceLabel": "Sainte-Maxime Tourisme",
+  "sourceCheckedAt": "2026-12-08",
+  "time": "16:30",
+  "featured": true
+},
+{
+  "id": "maxime-feu-noel-2026",
+  "titleFr": "Feu d’artifice de Noël",
+  "title": "Christmas fireworks",
+  "start": "2026-12-26",
+  "location": "Sainte-Maxime",
+  "venue": "Plage Luc Provensal",
+  "category": "family",
+  "summaryFr": "Un rendez-vous sur le front de mer pour le feu d’artifice de Noël.",
+  "summary": "Head to the seafront for the Christmas fireworks.",
+  "whyFr": "Une idée de sortie pour découvrir le Golfe en décembre.",
+  "why": "An idea for discovering the Golfe in December.",
+  "practicalFr": "À 18h30, plage Luc Provensal, promenade A. Simon-Lorière ; accès libre.",
+  "practical": "18:30, Luc Provensal beach, Promenade A. Simon-Lorière; free admission.",
+  "source": "https://www.sainte-maxime.com/agenda/feu-dartifice-de-noel-sainte-maxime-fr-6852789/",
+  "sourceLabel": "Sainte-Maxime Tourisme",
+  "sourceCheckedAt": "2026-12-08",
+  "time": "18:30"
+},
+{
+  "id": "cogolin-carte-noel-2026",
+  "titleFr": "Atelier carte de Noël artistique",
+  "title": "Artistic Christmas card workshop",
+  "start": "2026-12-09",
+  "location": "Cogolin",
+  "venue": "Le Château",
+  "category": "culture",
+  "summaryFr": "Margot Luce propose aux adultes de réaliser une carte à la peinture fluorescente.",
+  "summary": "Margot Luce guides adults in creating a card with fluorescent paint.",
+  "whyFr": "Une idée de sortie pour découvrir le Golfe en décembre.",
+  "why": "An idea for discovering the Golfe in December.",
+  "practicalFr": "À 14h ; pour adultes, gratuit sur inscription au 04 94 95 27 14.",
+  "practical": "14:00; for adults, free with booking on +33 4 94 95 27 14.",
+  "source": "https://www.cogolin.fr/agenda/atelier-carte-de-noel/",
+  "sourceLabel": "Ville de Cogolin",
+  "sourceCheckedAt": "2026-12-08",
+  "time": "14:00"
+},
   {
     "id": "rayol-visite-jardinier-2026",
     "title": "The gardener’s visit",

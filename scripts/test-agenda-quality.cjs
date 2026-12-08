@@ -58,3 +58,12 @@ console.log('Editorial priority, dated appointments, catalogue source deduplicat
 const verifiedDoc=merged.find(e=>e.id==='baleines');
 const laterDoc={...officialAgendaSnapshot.find(e=>e.source.includes('7951129')),sourceCheckedAt:'2026-10-24',sessions:[{start:'2026-10-23',time:'21:00'}]};
 assert.equal(mergeOfficialAgenda([verifiedDoc],[laterDoc])[0].sessions[0].time,'21:00','newer provider corrections still replace verified dates');
+// A status-less provider refresh must not resurrect the verified Pampelonne cancellation.
+{
+ const {mergeOfficialAgenda}=require('../lib/agendaQuality.ts');
+ const {verifiedNewEvents}=require('../data/agendaVerified.ts');
+ const cancelled=verifiedNewEvents.find(e=>e.id==='nettoyons-pampelonne-decembre');
+ assert.ok(cancelled.cancelled);
+ const refreshed=mergeOfficialAgenda([cancelled],[{...cancelled,id:'apidae-7517103',cancelled:undefined,sourceCheckedAt:'2026-12-09'}]);
+ assert.equal(qualityAgendaEvents(refreshed).length,0);
+}
