@@ -1,3 +1,5 @@
+import brand from '../design/home/pilot.module.css';
+import styles from '../../../components/EditorialHubs.module.css';
 import { notFound } from "next/navigation";
 import SiteHeader from "../../../components/SiteHeader";
 import Breadcrumbs from "../../../components/Breadcrumbs";
@@ -23,7 +25,7 @@ export default async function Page({ params }: Props) {
   if (!isLocale(locale)) notFound();
   const fr = locale === "fr";
   const featured=guides.find(guide=>guide.slug==="activites-gratuites-golfe-saint-tropez")!;
-  return <main className="guides-hub min-h-screen">
+  return <main className={`guides-hub min-h-screen ${brand.pilot} ${styles.hub}`}>
     <SiteHeader locale={locale} path="/guides" />
     <Breadcrumbs locale={locale} items={[{ name: "LE GOLFE", path: `/${locale}` }, { name: "Guides", path: `/${locale}/guides` }]} />
     <CollectionSchema name={fr ? "Guides pratiques du Golfe" : "Practical Golfe guides"} path={`/${locale}/guides`} items={guides.map(guide => ({ name: guide.copy[locale].seoTitle, path: `/${locale}/guides/${guide.slug}` }))} />

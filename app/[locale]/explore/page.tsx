@@ -1,3 +1,5 @@
+import brand from '../design/home/pilot.module.css';
+import styles from '../../../components/EditorialHubs.module.css';
 import Link from "next/link";
 import {hasExploreParameters,type PublicSearchParams} from "../../../lib/publicRouteUrls";
 import { pageMetadata } from "../../../lib/seo";
@@ -18,7 +20,7 @@ type Props={params:Promise<{locale:string}>;searchParams?:Promise<PublicSearchPa
 export default async function Page({params,searchParams}:Props){
  const {locale:l}=await params;if(!isLocale(l))notFound();const fr=l==="fr";
  const sp=await searchParams??{};const initialFilter=resolveExploreFilter(sp.filter,sp.mood);const {query,town}=resolveExploreSearch(sp.q,sp.town);
- return <main className="explore-background explore-hub min-h-screen"><SiteHeader locale={l} path={exploreFilterHref(l,initialFilter,query,town).slice(3)}/>
+ return <main className={`explore-background explore-hub min-h-screen ${brand.pilot} ${styles.hub}`}><SiteHeader locale={l} path={exploreFilterHref(l,initialFilter,query,town).slice(3)}/>
   <section className="lg-shell explore-page">
    <div className="explore-intro">
     <div>
