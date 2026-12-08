@@ -1,5 +1,5 @@
 .slider{min-width:0;width:100%;align-self:center}
-.viewport{overflow:hidden;background:#e8f7fb;touch-action:pan-y;aspect-ratio:1;position:relative}
+.viewport{overflow:hidden;background:#e8f7fb;touch-action:pan-y;aspect-ratio:16/9;position:relative}
 .track{display:flex;width:100%;height:100%;transition:transform .55s cubic-bezier(.22,.61,.36,1);will-change:transform}
 .slide{flex:0 0 100%;height:100%;min-width:0}
 .imageLink{display:block;width:100%;height:100%;position:relative;color:#fff}
@@ -22,6 +22,6 @@
 .credit a{text-decoration:underline;text-underline-offset:3px}
 .slider :is(a,button):focus-visible,.viewport:focus-visible{outline:2px solid #00758f;outline-offset:3px}
 .imageLink:focus-visible{outline:2px solid #fff;outline-offset:-6px}
-@media(max-width:900px){.viewport{aspect-ratio:4/3}.caption h2{font-size:48px}.credit{min-height:0}}
-@media(max-width:600px){.caption{bottom:24px;left:24px;right:24px}.caption h2{font-size:40px}.caption>span{margin-top:14px}.controls{gap:12px;padding-top:8px}.credit{font-size:11px}}
+@media(max-width:900px){.viewport{aspect-ratio:16/9}.caption h2{font-size:48px}.credit{min-height:0}}
+@media(max-width:600px){.viewport{aspect-ratio:16/10}.caption{bottom:24px;left:24px;right:24px}.caption h2{font-size:40px}.caption>span{margin-top:14px}.controls{gap:12px;padding-top:8px}.credit{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.track,.arrows button{transition:none}}

@@ -1,3 +1,4 @@
+@font-face{font-family:'LG Bureau Sans';src:url('/fonts/inter/normal-700.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
 @font-face{font-family:'LG Bureau Serif';src:url('/fonts/instrument-serif/normal-400.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:'LG Bureau Serif';src:url('/fonts/instrument-serif/italic-400.woff') format('woff');font-style:italic;font-weight:400;font-display:swap}
 @font-face{font-family:'LG Bureau Sans';src:url('/fonts/inter/normal-400.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
@@ -40,7 +41,7 @@
 .pilot :global(.home-place-copy),.pilot :global(.home-guide-grid .guide-library-card-copy){padding:24px 0;background:#fff}
 .pilot :global(.home-place-image),.pilot :global(.guide-library-card-image){border-radius:0}
 .pilot :global(img){border-radius:0;filter:none}
-.pilot :global(.home-place-copy h3),.pilot :global(.guide-library-card-copy h3),.pilot :global(.home-town-grid h3),.pilot :global(.home-planning-inner aside h3){font-family:'LG Bureau Serif',Georgia,serif;font-size:34px;font-weight:400;line-height:1.1;letter-spacing:-.018em;text-transform:none}
+.pilot :global(.home-place-copy h3),.pilot :global(.guide-library-card-copy h3),.pilot :global(.home-town-grid h3),.pilot :global(.home-planning-inner aside h3){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:30px;font-weight:700;line-height:1.16;letter-spacing:-.035em;text-transform:none}
 .pilot :global(.home-place-copy>p:not(.lg-kicker)),.pilot :global(.home-guide-grid .guide-library-card-copy>p:not(.lg-kicker)){font-size:16px;font-weight:400;line-height:1.7;color:#555;margin-top:16px}
 .pilot :global(.home-place-copy>span),.pilot :global(.guide-library-card-copy>span){font-size:12px;font-weight:500;color:#111;border-color:#ddd}
 .pilot :global(.home-place-credit){font-size:12px;font-weight:400;padding:0 0 18px;color:#666}
@@ -52,7 +53,7 @@
 .pilot :global(.home-update-panel header>div>span){font-size:12px;font-weight:400;color:#aaa}
 .pilot :global(.home-update-panel header>p){font-size:16px;font-weight:400;line-height:1.7;color:#ccc}
 .pilot :global(.home-update-panel h2){font-size:46px;color:#fff}
-.pilot :global(.home-update-panel h3){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:17px;font-weight:500;line-height:1.35;letter-spacing:-.015em;text-transform:none;color:#fff}
+.pilot :global(.home-update-panel h3){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:17px;font-weight:700;line-height:1.35;letter-spacing:-.015em;text-transform:none;color:#fff}
 .pilot :global(.home-update-panel ul),.pilot :global(.home-update-panel li){border-color:#444}
 .pilot :global(.home-update-panel>nav a),.pilot :global(.home-update-panel>a:last-child){font-size:12px;font-weight:500;letter-spacing:.02em;background:transparent;color:#fff;border:1px solid #777;border-radius:0;text-transform:none}
 .pilot :global(.home-update-panel a:hover h3){color:#82def2}
@@ -62,7 +63,8 @@
 .pilot :global(.home-update-panel li a>div>p:first-child){font-size:12px;letter-spacing:.06em}
 .pilot :global(.home-stay-planning){background:#111;color:#fff}
 .pilot :global(.home-planning-inner){padding-top:64px;padding-bottom:64px;gap:64px}
-.pilot :global(.home-planning-inner h2),.pilot :global(.home-planning-inner aside h3){color:#fff;font-weight:400}
+.pilot :global(.home-planning-inner h2){color:#fff;font-weight:400}
+.pilot :global(.home-planning-inner aside h3){color:#fff;font-weight:700}
 .pilot :global(.home-planning-inner .lg-kicker){color:#82def2}
 .pilot :global(.home-planning-inner>div>p:not(.lg-kicker)),.pilot :global(.home-planning-inner aside>p:not(.lg-kicker)){font-size:16px;font-weight:400;line-height:1.75;color:#ccc}
 .pilot :global(.home-planning-inner li){font-size:12px;font-weight:400}
@@ -100,7 +102,7 @@
  .pilot :global(.home-hero){grid-template-columns:minmax(0,1fr);gap:32px;padding-top:40px;padding-bottom:40px}
  .pilot :global(.home-hero h1.lg-menu-title){font-size:clamp(56px,8.5vw,76px)}
  .pilot :global(.home-place-grid),.pilot :global(.home-guide-grid),.pilot :global(.home-town-grid){gap:20px}
- .pilot :global(.home-place-copy h3),.pilot :global(.guide-library-card-copy h3){font-size:30px}
+ .pilot :global(.home-place-copy h3),.pilot :global(.guide-library-card-copy h3){font-size:28px}
  .pilot :global(.home-planning-inner){gap:32px}
  :global(body):has(.pilot)>:global(footer) :global(.lg-shell){padding-inline:28px}
 }
@@ -125,7 +127,7 @@
  .pilot :global(.home-planning-inner){padding-block:40px}
  .pilot :global(.home-planning-inner aside){padding:24px}
  .pilot :global(.home-planning-inner ol){gap:14px}
- .pilot :global(.home-place-copy h3),.pilot :global(.guide-library-card-copy h3),.pilot :global(.home-town-grid h3){font-size:34px}
+ .pilot :global(.home-place-copy h3),.pilot :global(.guide-library-card-copy h3),.pilot :global(.home-town-grid h3){font-size:30px}
  .pilot :global(.home-homes figure){padding:0}
  :global(body):has(.pilot)>:global(footer) :global(.lg-shell){padding-inline:20px}
 }
@@ -134,3 +136,12 @@
 .pilot :global(.home-update-panel li a>div[aria-hidden=true]){background:#009fc7;color:#111}
 .pilot :global(.home-update-panel li a>div:first-child:not([aria-hidden])>span){border-color:#666;font-size:12px;font-weight:400}
 .pilot :global(.home-update-panel a:focus-visible){outline-color:#82def2}
+
+/* Approved concept 02; scoped substitution also covers the shared footer. */
+.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"]){width:210px;height:70px;overflow:hidden}
+.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"] img),:global(body):has(.pilot)>:global(footer a[aria-label="LE GOLFE — Saint-Tropez"] img){content:url('/media/brand/legolfe-logo-02-black.png');filter:none;mix-blend-mode:lighten;transform:scale(1.35);object-fit:contain;max-width:none;flex-shrink:0}
+.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"] img){width:210px;height:70px}
+:global(body):has(.pilot)>:global(footer a[aria-label="LE GOLFE — Saint-Tropez"]){width:270px;height:90px;overflow:hidden}
+:global(body):has(.pilot)>:global(footer a[aria-label="LE GOLFE — Saint-Tropez"] img){width:270px;height:90px}
+@media(max-width:900px){.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"]),.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"] img){width:170px;height:57px}}
+@media(max-width:600px){.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"]),.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"] img){width:130px;height:44px}}
