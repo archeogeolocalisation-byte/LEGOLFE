@@ -1,3 +1,5 @@
+import brand from '../design/home/pilot.module.css';
+import theme from '../../../components/AgendaEditorial.module.css';
 import { agendaRange } from "../../../lib/agendaDiscovery";
 import { parisIsoDay } from "../../../lib/localCalendar";
 import { pageMetadata } from "../../../lib/seo";
@@ -18,7 +20,7 @@ export default async function WhatsOn({ params,searchParams }: { params: Promise
   const merged = await getPublicEvents();
 
   return (
-    <main className="agenda-page min-h-screen bg-[var(--lg-blue)] text-[var(--lg-ivory)]">
+    <main className={`agenda-page min-h-screen bg-[var(--lg-blue)] text-[var(--lg-ivory)] ${brand.pilot} ${theme.dark}`}>
       <SiteHeader light={false} locale={locale} path="/whats-on" />
       <AgendaClient locale={locale} events={merged} initialDay={parisIsoDay()} initialCategory={initialCategory} initialRange={agendaRange(query.range)} />
     </main>
