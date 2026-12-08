@@ -71,6 +71,38 @@ const fixtures=new Map(localFeedSources.filter(source=>source.format!=="link").m
  assert.ok(html.includes(locale==='fr'?'Flux indisponible':'Feed unavailable'));assert.ok(!html.includes('Sélection conservée'));
  }
  assert.equal(localFeedSources.filter(s=>s.format==='link').length,5);
+ process.env.NEXT_PUBLIC_SITE_URL='https://www.legolfe.com';
+ const decemberNews=calendar.mergeLocalNews([],localNews,'2026-12-08');
+ const localPage=require('../app/[locale]/local/page.tsx');
+ for(const locale of ['fr','en']){
+  const metadata=await localPage.generateMetadata({params:Promise.resolve({locale})});
+  assert.equal(metadata.alternates.canonical,`https://www.legolfe.com/${locale}/local`);
+  assert.equal(metadata.alternates.languages[locale==='fr'?'en':'fr'],`https://www.legolfe.com/${locale==='fr'?'en':'fr'}/local`);
+  for(const month of [undefined,'2026-12','2026-11']){
+   state=[];index=0;
+   const html=renderToStaticMarkup(Journal({news:decemberNews,locale,today:'2026-12-08',month}));
+   assert.equal((html.match(/<h1[ >]/g)||[]).length,1);
+   const markup=html.match(/<script type="application\/ld\+json">([^]*?)<\/script>/);
+   assert.ok(markup,'public editions include structured data');
+   const schema=JSON.parse(markup[1]),url=`https://www.legolfe.com/${locale}/local${month?`/archives/${month}`:''}`;
+   assert.equal(schema['@type'],'CollectionPage');assert.equal(schema.inLanguage,locale);assert.equal(schema.url,url);
+   const visibleIds=[...html.matchAll(/data-local-news="([^"]+)"/g)].map(match=>match[1]);
+   const entries=schema.mainEntity.itemListElement;
+   assert.equal(schema.mainEntity.numberOfItems,visibleIds.length);
+   assert.deepEqual(entries.map(entry=>decodeURIComponent(new URL(entry.item.url).hash.slice(1))),visibleIds,'schema follows the visible edition and featured order');
+   entries.forEach((entry,i)=>{assert.equal(entry.position,i+1);assert.equal(entry.item.url,`${url}#${encodeURIComponent(visibleIds[i])}`);const item=decemberNews.find(item=>item.id===visibleIds[i]);assert.equal(entry.item.name,locale==='fr'?item.titleFr:item.title);});
+   if(!month){assert.ok(html.includes(`href="/${locale}/destinations/cogolin"`));assert.ok(html.includes(`href="/${locale}/destinations/saint-tropez"`));assert.ok(html.includes(`href="/${locale}/local/archives/2026-12"`));}
+  }
+ }
+ state=[];index=0;
+ const unsafe={...decemberNews[0],titleFr:'</script><script>alert(1)</script>'};
+ const safeHtml=renderToStaticMarkup(Journal({news:[unsafe],locale:'fr',today:'2026-12-08'}));
+ assert.ok(!safeHtml.includes(unsafe.titleFr),'HTML cannot escape the JSON-LD script');
+ assert.equal(JSON.parse(safeHtml.match(/<script type="application\/ld\+json">([^]*?)<\/script>/)[1]).mainEntity.itemListElement[0].item.name,unsafe.titleFr);
+ const previousVercelEnv=process.env.VERCEL_ENV;process.env.VERCEL_ENV='preview';state=[];index=0;
+ assert.ok(!renderToStaticMarkup(Journal({news:decemberNews,locale:'fr',today:'2026-12-08'})).includes('application/ld+json'),'previews do not emit public canonical news URLs');
+ assert.equal((await localPage.generateMetadata({params:Promise.resolve({locale:'fr'})})).robots.index,false);
+ if(previousVercelEnv===undefined)delete process.env.VERCEL_ENV;else process.env.VERCEL_ENV=previousVercelEnv;
  const archive=require('../app/[locale]/local/archives/[month]/page.tsx');process.env.NEXT_PUBLIC_SITE_URL='https://www.legolfe.com';const meta=await archive.generateMetadata({params:Promise.resolve({locale:'fr',month:'2026-10'})});assert.equal(meta.alternates.canonical,'https://www.legolfe.com/fr/local/archives/2026-10');for(const month of ['2026-13','2026-01','bad'])await assert.rejects(()=>archive.default({params:Promise.resolve({locale:'fr',month})}),/NOT_FOUND/);Module._load=load;
- console.log('Local news: 15 local sources, 3 public RSS feeds, 12 reviewed source links, 14 checked public headlines, own context illustrations, URL/date/XML validation, fallback, moderated RSS import, 20 retained stories, monthly archives, category/place filters, FR/EN rendering and archive metadata passed.');
+ console.log('Local news: 15 local sources, 3 public RSS feeds, 12 reviewed source links, 14 checked public headlines, own context illustrations, URL/date/XML validation, fallback, moderated RSS import, retained stories, monthly archives, category/place filters, FR/EN rendering, canonical metadata, town links, edition-aligned JSON-LD and script escaping passed.');
 })().catch(error=>{console.error(error);process.exitCode=1;});
