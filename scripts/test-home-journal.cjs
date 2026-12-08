@@ -24,7 +24,7 @@ const nodes=e=>!e||typeof e!=='object'?[]:Array.isArray(e)?e.flatMap(nodes):[e,.
  assert.equal(Home.dynamic,'force-dynamic');
  for(const locale of ['fr','en']){
   let tree=await Home.default({params:Promise.resolve({locale})}),all=nodes(tree);const updates=all.find(n=>n.type?.name==='HomeUpdates');assert.deepEqual(updates.props.news.map(n=>n.id),['live-new','middle','older']);assert.deepEqual(updates.props.events.map(n=>n.id),['current']);assert.deepEqual(updates.props.window,{from:'2026-10-29',to:'2026-11-04'});
-  const hero=all.find(n=>n.props?.className==='home-hero-photo');const heroImage=nodes(hero).find(n=>n.props?.src==='/images/saint-tropez-home-v43.png');assert.ok(heroImage.props.preload);assert.ok(heroImage.props.sizes.includes('55vw'));
+  const slider=all.find(n=>n.type?.name==='HeroSlider');assert.ok(slider);assert.equal(slider.props.slides.length,3);assert.ok(slider.props.slides.every(slide=>slide.href.startsWith(`/${locale}/place/`)));assert.ok(!all.some(n=>n.props?.className==='home-hero-photo'));
   const places=all.find(n=>n.props?.className==='home-place-grid');assert.equal(places.props.children.length,3);assert.ok(!places.props.className.includes('hidden'));const guideGrid=all.find(n=>n.props?.className==='home-guide-grid');assert.equal(guideGrid.props.children.length,3);
   const html=renderToStaticMarkup(tree);assert.equal((html.match(/<h1[ >]/g)||[]).length,1);
   for(const href of ['/explore','/guides','/whats-on?range=weekend','/whats-on?range=today','/saved','/stay','/ask','/carte-touristique'])assert.ok(html.includes(`href="/${locale}${href}"`),href);
@@ -36,5 +36,5 @@ const nodes=e=>!e||typeof e!=='object'?[]:Array.isArray(e)?e.flatMap(nodes):[e,.
  }
  events=[];news=[];for(const locale of ['fr','en']){const html=renderToStaticMarkup(await Home.default({params:Promise.resolve({locale})}));assert.ok(html.includes(locale==='fr'?'Aucun rendez-vous publié':'No listings for the next seven days'));assert.ok(html.includes(locale==='fr'?'Aucune information publiée':'No published updates'));assert.ok(html.includes(`href="/${locale}/local"`));}
  await assert.rejects(Home.default({params:Promise.resolve({locale:'de'})}),/NOT_FOUND/);
- console.log('PASS: homepage FR/EN — preserved hero and metadata, three visible place/guide cards, full discovery/stay paths, live approved news order with future exclusion, seven-day events and empty states.');
+ console.log('PASS: homepage FR/EN — three-photo slider and preserved metadata, three visible place/guide cards, full discovery/stay paths, live approved news order with future exclusion, seven-day events and empty states.');
 })().catch(error=>{console.error(error);process.exitCode=1;});

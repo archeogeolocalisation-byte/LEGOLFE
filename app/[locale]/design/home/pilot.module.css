@@ -1,0 +1,147 @@
+@font-face{font-family:'LG Bureau Sans';src:url('/fonts/inter/normal-700.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:'LG Bureau Serif';src:url('/fonts/instrument-serif/normal-400.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'LG Bureau Serif';src:url('/fonts/instrument-serif/italic-400.woff') format('woff');font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:'LG Bureau Sans';src:url('/fonts/inter/normal-400.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'LG Bureau Sans';src:url('/fonts/inter/normal-500.woff') format('woff');font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:'LG Bureau Sans';src:url('/fonts/inter/normal-600.woff') format('woff');font-style:normal;font-weight:600;font-display:swap}
+
+/* A page-scoped proposal. No production component or global palette is changed. */
+.pilot{--lg-blue:#009fc7;--lg-ivory:#fff;--lg-sand:#fff;--lg-dark-copy:#d8d8d8;--lg-sky:#82def2;--lg-navy-surface:#151515;--lg-navy-border:#505050;font-family:'LG Bureau Sans',Arial,sans-serif;color:#111;background:#fff}
+.pilot :global(.home-journal){--editorial-ink:#111;--editorial-azure:#009fc7;--editorial-ice:#fff;--editorial-line:#ddd;color:#111;background:#fff;font-family:inherit}
+.pilot :global(.lg-shell){max-width:1360px;padding-inline:48px}
+.pilot :global(.site-header--navy){background:#111;color:#fff;border-color:#404040}
+.pilot :global(.site-header--navy nav){max-width:1360px;padding:24px 48px 0}
+.pilot :global(.site-header--navy nav>div:first-child){border:0;padding-bottom:24px}
+.pilot :global(.site-header--navy nav a){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:12px;line-height:1.5;letter-spacing:.085em;font-weight:400}
+.pilot :global(.site-header--navy nav a:last-child){border-color:#555;background:transparent;color:#fff}
+.pilot :global(.site-header--navy nav a:hover){color:#82def2}
+.pilot :global(.lg-kicker){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:12px;line-height:1.5;letter-spacing:.12em;font-weight:500;color:#00758f}
+.pilot :global(.home-hero){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:48px;padding-top:48px;padding-bottom:48px;border-bottom:1px solid #d6d6d6}
+.pilot :global(.home-hero-copy){max-width:none}
+.pilot :global(.home-hero h1.lg-menu-title){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:clamp(48px,5.3vw,74px);font-weight:600;line-height:1.14;letter-spacing:-.065em;text-transform:uppercase;color:#111;margin:24px 0 0}
+.pilot :global(.home-hero h1 em){font-family:'LG Bureau Serif',Georgia,serif;font-size:1.23em;font-weight:400;font-style:italic;letter-spacing:-.035em;text-transform:none;color:#009fc7}
+.pilot :global(.home-hero-copy>p:not(.lg-kicker)){max-width:64ch;font-family:'LG Bureau Sans',Arial,sans-serif;font-size:16px;line-height:1.8;font-weight:400;color:#414141;margin-top:30px}
+.pilot :global(.home-hero-actions){margin-top:24px;gap:12px}
+.pilot :global(.home-hero-note){font-size:12px;color:#666;margin-top:20px}
+.pilot :global(.lg-btn){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:12px;font-weight:500;line-height:1.5;letter-spacing:.025em;min-height:48px;border:1px solid #b5b5b5;border-radius:0;color:#111;background:#fff;padding-inline:20px}
+.pilot :global(.home-primary){background:#009fc7;border-color:#009fc7;color:#111}
+.pilot :global(.lg-btn:hover){background:#111;border-color:#111;color:#fff}
+.pilot :global(.home-text-link){font-size:12px;font-weight:500;color:#111;text-underline-offset:6px;letter-spacing:.02em}
+.pilot :global(.home-text-link:hover){color:#00758f}
+.pilot :global(.home-section-heading h2),.pilot :global(.home-update-panel h2),.pilot :global(.home-planning-inner h2),.pilot :global(.home-homes h2){font-family:'LG Bureau Serif',Georgia,serif;font-size:clamp(36px,4.2vw,58px);font-weight:400;line-height:1.06;letter-spacing:-.025em;text-transform:none;color:#111;margin-top:14px}
+.pilot :global(.home-section-intro){font-size:16px;font-weight:400;line-height:1.8;color:#555;max-width:66ch}
+.pilot :global(.home-discover),.pilot :global(.home-guides),.pilot :global(.home-villages){padding-top:56px;padding-bottom:56px}
+.pilot :global(.home-intents){gap:0;margin:28px 0;border-top:1px solid #ddd;border-bottom:1px solid #ddd}
+.pilot :global(.home-intents a){border:0;border-right:1px solid #ddd;border-radius:0;background:#fff;font-size:12px;font-weight:400;min-height:44px;padding:12px 18px}
+.pilot :global(.home-intents a:first-child){padding-left:0}
+.pilot :global(.home-intents a:last-child){border-right:0}
+.pilot :global(.home-intents a:hover){background:#f3fcff;color:#009fc7}
+.pilot :global(.home-place-grid),.pilot :global(.home-guide-grid),.pilot :global(.home-town-grid){gap:28px}
+.pilot :global(.home-place-grid article),.pilot :global(.home-guide-grid .guide-library-card),.pilot :global(.home-town-grid article){border:0;border-bottom:1px solid #ddd;border-radius:0;box-shadow:none;background:#fff;overflow:hidden}
+.pilot :global(.home-place-copy),.pilot :global(.home-guide-grid .guide-library-card-copy){padding:24px 0;background:#fff}
+.pilot :global(.home-place-image),.pilot :global(.guide-library-card-image){border-radius:0}
+.pilot :global(img){border-radius:0;filter:none}
+.pilot :global(.home-place-copy h3),.pilot :global(.guide-library-card-copy h3),.pilot :global(.home-town-grid h3),.pilot :global(.home-planning-inner aside h3){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:30px;font-weight:700;line-height:1.16;letter-spacing:-.035em;text-transform:none}
+.pilot :global(.home-place-copy>p:not(.lg-kicker)),.pilot :global(.home-guide-grid .guide-library-card-copy>p:not(.lg-kicker)){font-size:16px;font-weight:400;line-height:1.7;color:#555;margin-top:16px}
+.pilot :global(.home-place-copy>span),.pilot :global(.guide-library-card-copy>span){font-size:12px;font-weight:500;color:#111;border-color:#ddd}
+.pilot :global(.home-place-credit){font-size:12px;font-weight:400;padding:0 0 18px;color:#666}
+.pilot :global(.home-media-label){background:#fff;color:#111;border:0;border-radius:0;font-size:12px}
+.pilot :global(.home-updates){background:#111;color:#fff;border-color:#333}
+.pilot :global(.home-updates>.lg-shell){padding-top:56px;padding-bottom:56px;gap:40px}
+.pilot :global(.home-update-panel){border:0;border-top:1px solid #555;padding:26px 0 0;background:transparent;border-radius:0}
+.pilot :global(.home-update-panel:nth-child(2)){border-top-color:#555}
+.pilot :global(.home-update-panel header>div>span){font-size:12px;font-weight:400;color:#aaa}
+.pilot :global(.home-update-panel header>p){font-size:16px;font-weight:400;line-height:1.7;color:#ccc}
+.pilot :global(.home-update-panel h2){font-size:46px;color:#fff}
+.pilot :global(.home-update-panel h3){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:17px;font-weight:700;line-height:1.35;letter-spacing:-.015em;text-transform:none;color:#fff}
+.pilot :global(.home-update-panel ul),.pilot :global(.home-update-panel li){border-color:#444}
+.pilot :global(.home-update-panel>nav a),.pilot :global(.home-update-panel>a:last-child){font-size:12px;font-weight:500;letter-spacing:.02em;background:transparent;color:#fff;border:1px solid #777;border-radius:0;text-transform:none}
+.pilot :global(.home-update-panel a:hover h3){color:#82def2}
+.pilot :global(.home-update-panel>nav a:hover),.pilot :global(.home-update-panel>a:last-child:hover){background:#009fc7;border-color:#009fc7;color:#111}
+.pilot :global(.home-update-panel li p){font-size:16px;font-weight:400;line-height:1.65;color:#ccc}
+.pilot :global(.home-update-panel li time){font-size:12px;font-weight:400;line-height:1.65;color:#bbb}
+.pilot :global(.home-update-panel li a>div>p:first-child){font-size:12px;letter-spacing:.06em}
+.pilot :global(.home-stay-planning){background:#111;color:#fff}
+.pilot :global(.home-planning-inner){padding-top:64px;padding-bottom:64px;gap:64px}
+.pilot :global(.home-planning-inner h2){color:#fff;font-weight:400}
+.pilot :global(.home-planning-inner aside h3){color:#fff;font-weight:700}
+.pilot :global(.home-planning-inner .lg-kicker){color:#82def2}
+.pilot :global(.home-planning-inner>div>p:not(.lg-kicker)),.pilot :global(.home-planning-inner aside>p:not(.lg-kicker)){font-size:16px;font-weight:400;line-height:1.75;color:#ccc}
+.pilot :global(.home-planning-inner li){font-size:12px;font-weight:400}
+.pilot :global(.home-planning-inner aside){background:transparent;border:1px solid #555;border-radius:0;padding:30px}
+.pilot :global(.home-stay-planning .home-saved-button){background:#009fc7;border-color:#009fc7;color:#111}
+.pilot :global(.home-stay-planning .home-ask-button){background:transparent;border:1px solid #777;color:#fff;border-radius:0;font-size:12px;font-weight:500}
+.pilot :global(.home-planning-inner>div>.home-planning-note){font-size:12px;color:#bbb}
+.pilot :global(.home-town-grid h3){padding:20px 0 24px}
+.pilot :global(.home-illustration-credit){font-size:12px;color:#666}
+.pilot :global(.home-homes){background:#fff;border:0;border-top:1px solid #111;border-bottom:1px solid #ddd;border-radius:0;padding-top:40px;padding-bottom:40px;margin-bottom:64px}
+.pilot :global(.home-homes>div){padding-left:0}
+.pilot :global(.home-homes p:not(.lg-kicker)){color:#555;font-weight:400}
+.pilot :global(.home-homes figcaption){font-size:12px;color:#666}
+.pilot :global(:is(a,button)):focus-visible{outline:2px solid #009fc7;outline-offset:5px}
+.pilot :global(.site-header--navy a):focus-visible,.pilot :global(.home-stay-planning a):focus-visible{outline-color:#82def2}
+
+/* The shared footer lives outside the route. :has keeps these overrides test-page only. */
+:global(body):has(.pilot)>:global(footer){--lg-blue:#009fc7;--lg-ivory:#fff;--lg-sand:#fff;--lg-dark-copy:#ccc;--lg-navy-surface:#111;background:#111;border-color:#444;color:#fff;font-family:'LG Bureau Sans',Arial,sans-serif}
+:global(body):has(.pilot)>:global(footer) :global(p){font-weight:400;letter-spacing:normal;color:#ccc}
+:global(body):has(.pilot)>:global(footer) :global(h2){font-family:'LG Bureau Serif',Georgia,serif;font-weight:400;color:#fff;font-size:30px;letter-spacing:-.015em;text-transform:none}
+:global(body):has(.pilot)>:global(footer) :global(.lg-shell){max-width:1360px;padding-inline:48px}
+:global(body):has(.pilot)>:global(footer) :global(a){font-weight:400}
+:global(body):has(.pilot)>:global(footer) :global(a:hover){color:#82def2}
+:global(body):has(.pilot)>:global(footer) :global(nav h2){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#82def2}
+:global(body):has(.pilot)>:global(footer) :global(nav a){font-size:14px}
+:global(body):has(.pilot)>:global(footer) :global(a[href$='/contact']){background:#009fc7;color:#111}
+:global(body):has(.pilot)>:global(footer) :global(.lg-shell>div:first-child>div:first-child>p:first-of-type){font-family:'LG Bureau Serif',Georgia,serif;font-size:44px;line-height:1.06;color:#fff}
+:global(body):has(.pilot)>:global(footer) :global(a:focus-visible){outline-color:#82def2}
+
+@media(max-width:900px){
+ .pilot :global(.lg-shell){padding-inline:28px}
+ .pilot :global(.site-header--navy nav){padding-inline:28px}
+ .pilot :global(.site-header--navy nav>div:last-child){align-items:center;padding-block:4px}
+ .pilot :global(.site-header--navy nav>div:last-child a){display:inline-flex;align-items:center;min-height:44px}
+ .pilot :global(.home-hero){grid-template-columns:minmax(0,1fr);gap:32px;padding-top:40px;padding-bottom:40px}
+ .pilot :global(.home-hero h1.lg-menu-title){font-size:clamp(56px,8.5vw,76px)}
+ .pilot :global(.home-place-grid),.pilot :global(.home-guide-grid),.pilot :global(.home-town-grid){gap:20px}
+ .pilot :global(.home-place-copy h3),.pilot :global(.guide-library-card-copy h3){font-size:28px}
+ .pilot :global(.home-planning-inner){gap:32px}
+ :global(body):has(.pilot)>:global(footer) :global(.lg-shell){padding-inline:28px}
+}
+@media(max-width:600px){
+ .pilot :global(.lg-shell){padding-inline:20px}
+ .pilot :global(.site-header--navy nav){padding:18px 20px 0}
+ .pilot :global(.site-header--navy nav a){font-size:11px}
+ .pilot :global(.site-header--navy nav>div:first-child){padding-bottom:12px}
+ .pilot :global(.lg-kicker){font-size:11px;letter-spacing:.09em}
+ .pilot :global(.home-hero){padding-top:38px;padding-bottom:38px}
+ .pilot :global(.home-hero h1.lg-menu-title){font-size:clamp(44px,11.5vw,66px);line-height:1.12;letter-spacing:-.055em;margin-top:22px}
+ .pilot :global(.home-hero-copy>p:not(.lg-kicker)){margin-top:24px;font-size:16px;line-height:1.75}
+ .pilot :global(.home-hero-actions){flex-direction:column;align-items:stretch}
+ .pilot :global(.home-hero-actions .lg-btn){flex:auto;min-height:48px}
+ .pilot :global(.home-section-heading){align-items:start;gap:14px}
+ .pilot :global(.home-section-heading h2),.pilot :global(.home-update-panel h2),.pilot :global(.home-planning-inner h2),.pilot :global(.home-homes h2){font-size:40px}
+ .pilot :global(.home-discover),.pilot :global(.home-guides),.pilot :global(.home-villages){padding-block:40px}
+ .pilot :global(.home-intents){row-gap:0;margin-top:20px}
+ .pilot :global(.home-intents a){font-size:12px;padding:12px;flex:1 0 30%;justify-content:center;border-bottom:1px solid #eee}
+ .pilot :global(.home-intents a:first-child){padding-left:12px}
+ .pilot :global(.home-updates>.lg-shell){padding-block:40px}
+ .pilot :global(.home-planning-inner){padding-block:40px}
+ .pilot :global(.home-planning-inner aside){padding:24px}
+ .pilot :global(.home-planning-inner ol){gap:14px}
+ .pilot :global(.home-place-copy h3),.pilot :global(.guide-library-card-copy h3),.pilot :global(.home-town-grid h3){font-size:30px}
+ .pilot :global(.home-homes figure){padding:0}
+ :global(body):has(.pilot)>:global(footer) :global(.lg-shell){padding-inline:20px}
+}
+
+.pilot :global(.home-updates .lg-kicker){color:#82def2}
+.pilot :global(.home-update-panel li a>div[aria-hidden=true]){background:#009fc7;color:#111}
+.pilot :global(.home-update-panel li a>div:first-child:not([aria-hidden])>span){border-color:#666;font-size:12px;font-weight:400}
+.pilot :global(.home-update-panel a:focus-visible){outline-color:#82def2}
+
+/* Approved concept 02; scoped substitution also covers the shared footer. */
+.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"]){width:210px;height:70px;overflow:hidden}
+.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"] img),:global(body):has(.pilot)>:global(footer a[aria-label="LE GOLFE — Saint-Tropez"] img){content:url('/media/brand/legolfe-logo-02-black.png');filter:none;mix-blend-mode:lighten;transform:scale(1.35);object-fit:contain;max-width:none;flex-shrink:0}
+.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"] img){width:210px;height:70px}
+:global(body):has(.pilot)>:global(footer a[aria-label="LE GOLFE — Saint-Tropez"]){width:270px;height:90px;overflow:hidden}
+:global(body):has(.pilot)>:global(footer a[aria-label="LE GOLFE — Saint-Tropez"] img){width:270px;height:90px}
+@media(max-width:900px){.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"]),.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"] img){width:170px;height:57px}}
+@media(max-width:600px){.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"]),.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"] img){width:130px;height:44px}}
