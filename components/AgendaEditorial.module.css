@@ -1,0 +1,14 @@
+.dark.dark{--lg-blue:#111;--lg-ivory:#fff;--lg-sky:#82def2;--lg-navy-deep:#0b0b0b;--lg-navy-surface:#191919;--lg-navy-border:#505050;--lg-dark-copy:#ccc;background:#111;color:#fff;font-family:'LG Bureau Sans',Arial,sans-serif}
+.dark.dark :global(.lg-menu-title){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:clamp(48px,5.3vw,74px);font-weight:600;line-height:1.14;letter-spacing:-.06em;color:#fff}
+.dark.dark :global(.lg-menu-title span){font-family:'LG Bureau Serif',Georgia,serif;font-size:1.23em;font-style:italic;font-weight:400;line-height:1.1;letter-spacing:-.035em;text-transform:none}
+.dark.dark :global(h2){font-family:'LG Bureau Serif',Georgia,serif;font-weight:400;line-height:1.15;letter-spacing:-.025em}
+.dark.dark :global(article h2),.dark.dark :global(article h3){font-family:'LG Bureau Sans',Arial,sans-serif;font-weight:700;line-height:1.18;letter-spacing:-.035em}
+.dark.dark :global(button),.dark.dark :global(input),.dark.dark :global(select){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:14px;font-weight:500;border-radius:0;min-height:44px}
+.dark.dark :global(select),.dark.dark :global(input){background:#191919;color:#fff;color-scheme:dark;border-color:#777}
+.dark.dark :global(button[aria-pressed=true]){background:#009fc7!important;color:#111;border-color:#009fc7}
+.dark.dark :global(.lg-btn){background:#009fc7;border-color:#009fc7;color:#111}
+.dark.dark :global(.lg-kicker){color:#82def2}
+.dark.dark :global(article){border-color:#505050;border-radius:0}
+.dark.dark :global(img){border-radius:0;filter:none}
+.dark.dark :global(:is(a,button,input,select)):focus-visible{outline:2px solid #82def2;outline-offset:4px}
+@media(max-width:600px){.dark.dark :global(.lg-menu-title){font-size:clamp(40px,10vw,58px)}}
