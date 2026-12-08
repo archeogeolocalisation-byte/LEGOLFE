@@ -9,6 +9,7 @@ import {parisIsoDay} from '../../../../lib/localCalendar';
 import {featuredEventsInWindow,dateWindow} from '../../../../lib/agendaCalendar';
 import type {Metadata} from 'next';
 import styles from './pilot.module.css';
+import HeroSlider from './HeroSlider';
 import Link from 'next/link';
 import {notFound} from 'next/navigation';
 import SiteHeader from '../../../../components/SiteHeader';
@@ -21,7 +22,7 @@ import {placeName} from '../../../../lib/placeNames';
 import {mediaForPlace} from '../../../../lib/placeMedia';
 
 export const dynamic='force-dynamic';
-export const metadata:Metadata={title:'LE GOLFE — Proposition homepage noir, blanc et bleu',description:'Page test : typographies inspirées de The Bureau, agencement LE GOLFE conservé.',robots:{index:false,follow:false},alternates:{canonical:null,languages:{}}};
+export const metadata:Metadata={title:'LE GOLFE — Proposition homepage noir, blanc et bleu azur',description:'Page test : typographies inspirées de The Bureau, agencement LE GOLFE conservé.',robots:{index:false,follow:false},alternates:{canonical:null,languages:{}}};
 
 export default async function Home({params}:{params:Promise<{locale:string}>}){
  const {locale:l}=await params;if(!isLocale(l))notFound();const fr=l==='fr';
@@ -32,10 +33,12 @@ export default async function Home({params}:{params:Promise<{locale:string}>}){
  const now=featuredEventsInWindow(events,window),news=publicNews.filter(item=>item.date<=today).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
  const picks=[{id:'grimaud',name:'Grimaud'},{id:'saint-tropez',name:'Saint-Tropez'},{id:'sainte-maxime',name:'Sainte-Maxime'}];
  const intents=[{id:'beach',fr:'Au bord de l’eau',en:'By the water'},{id:'walk',fr:'À pied',en:'On foot'},{id:'family',fr:'En famille',en:'With children'},{id:'eat',fr:'À table',en:'At the table'},{id:'heritage',fr:'Côté patrimoine',en:'Local heritage'},{id:'party',fr:'À la nuit tombée',en:'After dark'}];
+ const heroSlides=['pampelonne','port-grimaud','ramatuelle-village'].flatMap(id=>{const place=places.find(place=>place.id===id),media=mediaForPlace(id);return place&&media?[{id,title:placeName(place,l),eyebrow:`${fr?'À découvrir':'Discover'} · ${place.location}`,href:`/${l}/place/${id}`,image:media.src,alt:media.alt,credit:media.credit,license:media.license,source:media.source}]:[];});
  const featuredGuides=['activites-gratuites-golfe-saint-tropez','golfe-saint-tropez-avec-enfants','week-end-automne-golfe-saint-tropez'].flatMap(slug=>guides.filter(guide=>guide.slug===slug));
  return <div className={styles.pilot}><main className="home-page home-journal min-h-screen"><SiteHeader locale={l} path="/design/home"/>
   <section className="lg-shell home-hero">
    <div className="home-hero-copy"><p className="lg-kicker">GOLFE DE SAINT-TROPEZ / {fr?'LE GUIDE LOCAL':'YOUR LOCAL GUIDE'}</p><h1 className="lg-menu-title">{fr?<>Le Golfe.<br/><em>Autrement.</em></>:<>The Golfe.<br/><em>Differently.</em></>}</h1><p>{fr?'Les chemins que l’on emprunte, les tables où l’on s’attarde, les plages que l’on retrouve. Pour une journée ou quelques jours, faites du Golfe votre terrain de découverte.':'Paths to wander, tables to linger at, beaches to return to. For a day or a longer stay, make the Golfe your place to explore.'}</p><div className="home-hero-actions"><Link className="lg-btn home-primary" href={`/${l}/explore`}>{fr?'Explorer les lieux':'Explore places'} ↗</Link><Link className="lg-btn" href={`/${l}/whats-on?range=weekend`}>{fr?'Que faire ce week-end ?':'What’s on this weekend?'} →</Link></div><span className="home-hero-note">{fr?'Pour ceux d’ici et ceux de passage.':'For locals and those passing through.'}</span></div>
+   <HeroSlider locale={l} slides={heroSlides}/>
   </section>
   <section className="lg-shell home-discover" aria-labelledby="home-explore-title"><div className="home-section-heading"><div><p className="lg-kicker">{fr?'LES ADRESSES DU GOLFE':'PLACES AROUND THE GOLFE'}</p><h2 id="home-explore-title">{fr?'Commencez par une découverte.':'Start with a discovery.'}</h2></div><Link href={`/${l}/explore`} className="home-text-link">{fr?'Toutes les adresses':'All places'} ↗</Link></div>
    <nav className="home-intents" aria-label={fr?'Explorer selon vos envies':'Explore by mood'}>{intents.map(intent=><Link key={intent.id} href={`/${l}/explore?filter=${intent.id}`}>{fr?intent.fr:intent.en} ↗</Link>)}</nav>
