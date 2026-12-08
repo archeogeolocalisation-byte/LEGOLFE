@@ -57,7 +57,9 @@
 .pilot :global(.home-update-panel>nav a),.pilot :global(.home-update-panel>a:last-child){font-size:12px;font-weight:500;letter-spacing:.02em;background:#fff;color:#111;border:1px solid #b5b5b5;border-radius:0;text-transform:none}
 .pilot :global(.home-update-panel a:hover h3){color:#164dff}
 .pilot :global(.home-update-panel>nav a:hover),.pilot :global(.home-update-panel>a:last-child:hover){background:#164dff;border-color:#164dff;color:#fff}
-.pilot :global(.home-update-panel li p),.pilot :global(.home-update-panel li time){font-size:12px;font-weight:400;line-height:1.65;color:#555}
+.pilot :global(.home-update-panel li p){font-size:16px;font-weight:400;line-height:1.65;color:#555}
+.pilot :global(.home-update-panel li time){font-size:12px;font-weight:400;line-height:1.65;color:#555}
+.pilot :global(.home-update-panel li a>div>p:first-child){font-size:12px;letter-spacing:.06em}
 .pilot :global(.home-stay-planning){background:#111;color:#fff}
 .pilot :global(.home-planning-inner){padding-top:64px;padding-bottom:64px;gap:64px}
 .pilot :global(.home-planning-inner h2),.pilot :global(.home-planning-inner aside h3){color:#fff;font-weight:400}
@@ -78,12 +80,17 @@
 .pilot :global(.site-header--navy a):focus-visible,.pilot :global(.home-stay-planning a):focus-visible{outline-color:#aebfff}
 
 /* The shared footer lives outside the route. :has keeps these overrides test-page only. */
-:global(body):has(.pilot)>:global(footer){--lg-blue:#164dff;--lg-ivory:#fff;--lg-dark-copy:#ccc;--lg-navy-surface:#111;background:#111;border-color:#444;color:#fff;font-family:'LG Bureau Sans',Arial,sans-serif}
+:global(body):has(.pilot)>:global(footer){--lg-blue:#164dff;--lg-ivory:#fff;--lg-sand:#fff;--lg-dark-copy:#ccc;--lg-navy-surface:#111;background:#111;border-color:#444;color:#fff;font-family:'LG Bureau Sans',Arial,sans-serif}
 :global(body):has(.pilot)>:global(footer) :global(p){font-weight:400;letter-spacing:normal;color:#ccc}
 :global(body):has(.pilot)>:global(footer) :global(h2){font-family:'LG Bureau Serif',Georgia,serif;font-weight:400;color:#fff;font-size:30px;letter-spacing:-.015em;text-transform:none}
 :global(body):has(.pilot)>:global(footer) :global(.lg-shell){max-width:1360px;padding-inline:48px}
 :global(body):has(.pilot)>:global(footer) :global(a){font-weight:400}
 :global(body):has(.pilot)>:global(footer) :global(a:hover){color:#aebfff}
+:global(body):has(.pilot)>:global(footer) :global(nav h2){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#aebfff}
+:global(body):has(.pilot)>:global(footer) :global(nav a){font-size:14px}
+:global(body):has(.pilot)>:global(footer) :global(a[href$='/contact']){background:#164dff;color:#fff}
+:global(body):has(.pilot)>:global(footer) :global(.lg-shell>div:first-child>div:first-child>p:first-of-type){font-family:'LG Bureau Serif',Georgia,serif;font-size:44px;line-height:1.06;color:#fff}
+:global(body):has(.pilot)>:global(footer) :global(a:focus-visible){outline-color:#aebfff}
 
 @media(max-width:900px){
  .pilot :global(.lg-shell){padding-inline:28px}
