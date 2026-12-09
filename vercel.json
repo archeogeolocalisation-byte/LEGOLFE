@@ -42,7 +42,8 @@
       "design/agenda-local-azure": false,
       "design/local-paper-blue": false,
       "design/stay-villas-azure": false,
-      "design/place-guide-details-azure": false
+      "design/place-guide-details-azure": false,
+      "design/personal-pages-azure": false
     }
   }
 }
