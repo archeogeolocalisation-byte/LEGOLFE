@@ -1,0 +1,46 @@
+.homes.homes{background:#fff;color:#111;font-family:'LG Bureau Sans',Arial,sans-serif}
+.homes.homes :global(h1){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:clamp(42px,5.3vw,74px);font-weight:600;line-height:1.12;letter-spacing:-.055em;color:#111}
+.homes.homes :global(h2){font-family:'LG Bureau Serif',Georgia,serif;font-size:clamp(30px,3.2vw,44px);font-weight:400;line-height:1.12;letter-spacing:-.025em;color:#111}
+.homes.homes :global(h3),.homes.homes :global(h4){font-family:'LG Bureau Sans',Arial,sans-serif;font-weight:700;letter-spacing:-.025em;color:#111}
+.homes.homes :global(.villa-card h3){font-size:28px;line-height:1.16}
+.homes.homes :global(.stay-intro){font-size:16px;line-height:1.8;font-weight:400;color:#555}
+.homes.homes :global(.stay-hero-budget),.homes.homes :global(.villa-card-contact){color:#00758f}
+.homes.homes :global(.stay-hero-image),.homes.homes :global(.villa-card),.homes.homes :global(.lg-image){border-radius:0;box-shadow:none}
+.homes.homes :global(img){border-radius:0;filter:none}
+.homes.homes :global(.stay-hero-empty){background:#111;color:#fff;border-radius:0}
+.homes.homes :global(.stay-hero-empty .lg-kicker){color:#82def2}
+.homes.homes :global(.stay-hero-empty>p:nth-child(2)){font-family:'LG Bureau Serif',Georgia,serif;font-size:36px;font-weight:400}
+.homes.homes :global(.stay-hero-image figcaption){background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff}
+.homes.homes :global(.stay-how){background:#fff;border:1px solid #ddd;border-top:3px solid #009fc7;border-radius:0}
+.homes.homes :global(.stay-how h2){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:18px;font-weight:700}
+.homes.homes :global(.stay-how>div>span){color:#00758f}
+.homes.homes :global(.stay-how p){font-size:14px;color:#555;font-weight:400}
+.homes.homes :global(.stay-search){background:#f4f5f5;border:1px solid #ddd;border-radius:0}
+.homes.homes :global(.editor-input),.homes.homes :global(.stay-sort select){background:#fff;color:#111;border:1px solid #aaa;border-radius:0;font-size:16px}
+.homes.homes :global(button),.homes.homes :global(select),.homes.homes :global(input){font-family:'LG Bureau Sans',Arial,sans-serif;border-radius:0}
+.homes.homes :global(.stay-collections button),.homes.homes :global(.stay-amenity),.homes.homes :global(.stay-active button){border-radius:0;font-size:14px;min-height:44px}
+.homes.homes :global(.stay-collections button[aria-pressed=true]),.homes.homes :global(.stay-amenity:has(input:checked)),.homes.homes :global(.stay-distances .lg-btn[aria-current=page]){background:#009fc7;border-color:#009fc7;color:#111}
+.homes.homes :global(.villa-card){border:0;border-bottom:1px solid #ddd;background:#fff}
+.homes.homes :global(.villa-card-content){padding:24px 0}
+.homes.homes :global(.villa-card-highlights li),.homes.homes :global(.villa-collection-badge){border-radius:0;background:#f3fcff;color:#00758f}
+.homes.homes :global(.villa-card-description){font-size:16px;color:#555;font-weight:400}
+.homes.homes :global(.villa-card-bottom){border-color:#ddd}
+.homes.homes :global(.stay-assistance){border-radius:0;background:#111;border:0;padding:32px}
+.homes.homes :global(.stay-assistance h2){color:#fff}
+.homes.homes :global(.stay-assistance p){color:#ccc}
+.homes.homes :global(.stay-assistance .lg-kicker){color:#82def2}
+.homes.homes :global(.stay-assistance .lg-btn){background:#009fc7;border-color:#009fc7;color:#111}
+.homes.homes :global(.stay-host-invite){border-color:#ddd}
+.homes.homes :global(.villa-contact-panel),.homes.homes :global(.villa-stay-actions),.homes.homes :global(.villa-preview-panel){background:#fff;color:#111;border:1px solid #ddd;border-top:3px solid #009fc7;border-radius:0;box-shadow:none}
+.homes.homes :global(.villa-contact-panel h2),.homes.homes :global(.villa-stay-actions h2){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:24px;font-weight:700}
+.homes.homes :global(.villa-contact-panel p),.homes.homes :global(.villa-stay-actions p){color:#555}
+.homes.homes :global(.villa-contact-panel .lg-kicker),.homes.homes :global(.villa-stay-actions .lg-kicker){color:#00758f}
+.homes.homes :global(.villa-detail-nav){border-color:#ddd}
+.homes.homes :global(.villa-amenities li){border-radius:0;background:#fff;border-color:#ddd}
+.homes.homes :global(.lg-btn--dark){background:#009fc7;border-color:#009fc7;color:#111}
+.homes.homes :global(:is(a,button,input,select,summary)):focus-visible{outline:2px solid #00758f;outline-offset:4px}
+.homes.homes :global(.stay-assistance a):focus-visible,.homes.homes :global(.stay-hero-empty a):focus-visible{outline-color:#82def2}
+@media(max-width:600px){.homes.homes :global(h1){font-size:clamp(36px,9vw,54px)}.homes.homes :global(.stay-assistance){padding:24px}.homes.homes :global(.villa-card-content){padding:20px 0}}
+.homes.homes :global(.villa-contact-panel details){border-color:#ddd;color:#111}
+.homes.homes :global(.villa-contact-panel details :is(input,select,textarea)){background:#fff;color:#111;border-color:#aaa;border-radius:0;font-size:16px}
+.homes.homes :global(.villa-contact-panel details button){background:#009fc7;color:#111;border-radius:0;font-weight:700}

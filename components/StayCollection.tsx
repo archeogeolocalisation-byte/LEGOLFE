@@ -1,3 +1,5 @@
+import brand from '../app/[locale]/design/home/pilot.module.css';
+import theme from './HomesEditorial.module.css';
 import {villaHref} from '../lib/villaPaths';
 import Link from 'next/link';
 import SiteHeader from './SiteHeader';
@@ -18,7 +20,7 @@ export default async function StayCollection({locale,selection}:{locale:Locale;s
  const featured=list.find(v=>v.image);
  const title=selection?(fr?`Votre maison à ${selection.maxKm} km maximum de Saint-Tropez`:`Your home within ${selection.maxKm} km of Saint-Tropez`):(fr?'Votre maison dans le Golfe.':'Your home in the Golfe.');
  const intro=selection?(fr?selection.introFr:selection.introEn):(fr?'Quelques jours au village, une semaine en famille ou une parenthèse face à la mer. Choisissez le cadre de vos vacances, découvrez la maison, puis échangez directement avec son propriétaire.':'A few days in a village, a family week or a break by the sea. Choose your holiday setting, explore the home, then speak directly with its owner.');
- return <main className="stay-page">
+ return <main className={`stay-page ${brand.pilot} ${theme.homes}`}>
   <SiteHeader locale={locale} path={`/stay${selection?'/'+selection.slug:''}`}/>
   <Breadcrumbs locale={locale} items={[{name:'LE GOLFE',path:`/${locale}`},{name:fr?'Maisons & villas':'Houses & villas',path:`/${locale}/stay`},...(selection?[{name:`${selection.maxKm} km maximum`,path}]:[])]}/>
   <CollectionSchema name={fr?'Maisons et villas dans le Golfe de Saint-Tropez':'Houses and villas in the Golfe de Saint-Tropez'} path={path} items={list.map(v=>({name:v.name,path:villaHref(v.id,locale)}))}/>
