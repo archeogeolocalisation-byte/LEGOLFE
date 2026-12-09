@@ -1,3 +1,4 @@
+import styles from './HomeUpdates.module.css';
 import {agendaAlternatives} from "../lib/agendaDiscovery";
 import Link from "next/link";
 import type { GolfeEvent, EventCategory } from "../data/events";
@@ -21,7 +22,7 @@ export default function HomeUpdates({ locale, events, news, window }: {
   locale: Locale; events: GolfeEvent[]; news: LocalNewsItem[]; window: DateWindow;
 }) {
   const fr = locale === "fr";
-  return <section className="home-updates border-y border-black/15 bg-[#f7f6f2]">
+  return <section className={`home-updates border-y ${styles.band}`}>
     <div className="lg-shell grid gap-12 py-14 md:gap-8 md:py-20 lg:grid-cols-2 lg:gap-12">
       <section aria-labelledby="home-agenda-title" className="home-update-panel flex min-w-0 flex-col">
         <header className="border-t-4 border-[var(--lg-blue)] pt-5">

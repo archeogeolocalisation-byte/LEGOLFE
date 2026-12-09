@@ -29,6 +29,17 @@ for(const locale of ['fr','en']){
  viewport().props.onTouchStart({touches:[{clientY:100,clientX:300}]});viewport().props.onTouchCancel();viewport().props.onTouchEnd({changedTouches:[{clientY:100,clientX:100}]});assert.equal(active,1,'cancelled gestures do not navigate');
  assert.ok(render().find(n=>n.props?.['aria-live']==='polite'));
 }
+const React=require('react');
+for(const locale of ['fr','en']){
+ active=0;const copy=React.createElement('div',null,React.createElement('h1',null,'LE GOLFE'),React.createElement('a',{href:`/${locale}/explore`},'Explore'));
+ const renderHero=()=>nodes(Slider({slides,locale,children:copy}));
+ let tree=renderHero();assert.equal(tree.find(n=>n.props?.className==='overlay').props.children,copy);
+ assert.equal(tree.filter(n=>n.type==='h1').length,1);
+ for(const image of tree.filter(n=>n.props?.src&&n.props.fill))assert.equal(image.props.sizes,'100vw');
+ tree.find(n=>n.type==='button'&&n.props['aria-label']===(locale==='fr'?'Image suivante':'Next image')).props.onClick();
+ tree=renderHero();assert.equal(active,1);assert.equal(tree.find(n=>n.props?.className==='overlay').props.children,copy,'navigation preserves the introduction and its CTA');
+ assert.ok(!nodes(tree.find(n=>n.props?.className==='imageLink')).includes(copy),'intro links are never nested inside a slide link');
+}
 assert.equal(Slider({slides:[],locale:'fr'}),null);
 const {renderToStaticMarkup}=require('react-dom/server'),pilot=require('../app/[locale]/design/home/page.tsx');
 global.fetch=()=>{throw new Error('The design preview must not make live API calls');};
