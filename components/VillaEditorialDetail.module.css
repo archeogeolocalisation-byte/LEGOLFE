@@ -27,3 +27,26 @@
 .page.page{background:#fdfcf9;color:#0b3046;}
 .page .exampleCard :global(.lg-btn){background:#0b3046;color:#fff;border-color:#0b3046;}
 .page :global(dialog) button:focus-visible{outline-color:#fff;}
+
+/* Editorial identity for the house presentation models. */
+.page.page{background:#fff;color:#111;font-family:'LG Bureau Sans',Arial,sans-serif}
+.hero h1{font-family:'LG Bureau Sans',Arial,sans-serif;font-weight:600;font-size:clamp(42px,5.3vw,74px);line-height:1.12;letter-spacing:-.055em}
+.section h2{font-family:'LG Bureau Serif',Georgia,serif;font-weight:400;letter-spacing:-.025em}
+.tagline,.intro,.body,.reasons p,.note,.practical p,.gallery figcaption,.example span{color:#555;font-weight:400}
+.intro,.body,.reasons p{font-size:16px}
+.capacity,.nav,.section,.nearby,.nearby li,.price{border-color:#ddd}
+.capacity dt,.nearby small,.reasons article>span{color:#555}
+.points li{background:#f3fcff;border-color:#ddd;color:#00758f;font-weight:500}
+.amenities li{border-color:#ddd;border-radius:0;background:#fff}
+.amenities li span{color:#00758f}
+.amenities h3,.reasons h4,.reasonsTitle,.capacity dd{font-weight:700}
+.example{border-color:#009fc7}
+.exampleCard{background:#111;color:#fff;border-color:#555;border-top-color:#009fc7}
+.page.page .exampleCard h2{color:#fff;font-weight:700}.exampleCard>p:not(:first-child),.exampleCard .note{color:#ccc}
+.exampleCard .price{border-color:#555}
+.exampleCard a{color:#82def2}.exampleCard a:focus-visible{outline:2px solid #82def2;outline-offset:4px}
+@media(max-width:600px){.hero h1{font-size:clamp(36px,9vw,54px)}}
+
+.page.page .exampleCard :global(.lg-btn){background:#009fc7;border-color:#009fc7;color:#111}
+.exampleCard .price p{color:#ccc}
+.sidebarNote span{color:#555}
