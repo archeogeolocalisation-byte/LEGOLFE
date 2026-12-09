@@ -58,7 +58,8 @@ const mockPlan={format:'half',notes:[],steps:[
  {category:'beach',source:'requested',match:{p:places.find(p=>p.id==='pampelonne'),s:1,reasons:[],cautions:[]}},
  {category:'sea',source:'complementary',match:{p:places.find(p=>p.id==='caseneuve-catamaran'),s:1,reasons:[],cautions:[]}}
 ]};
-const map=mapAskPlan(mockPlan);
+// Exercise a deliberately unmapped provider even when the real catalogue gains coordinates.
+const map=mapAskPlan(mockPlan,{...require('../data/placeMapPoints.ts').placeMapPoints,'caseneuve-catamaran':[]});
 assert.equal(map.total,3);
 assert.deepEqual(map.mapped.map(x=>x.id),['caves-du-roy','pampelonne'].filter(id=>map.mapped.some(x=>x.id===id)));
 assert.ok(map.missing.some(x=>x.id==='caseneuve-catamaran'),'do not invent coordinates for unmapped providers');

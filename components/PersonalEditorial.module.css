@@ -1,0 +1,49 @@
+.personal.personal{font-family:'LG Bureau Sans',Arial,sans-serif;background:#fff;color:#111}
+.personal.personal.personal :global(h1){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:clamp(42px,5.3vw,74px);font-weight:600;line-height:1.13;letter-spacing:-.055em}
+.personal.personal.personal :global(h1 em),.personal.personal.personal :global(h1 .lg-accent){font-family:'LG Bureau Serif',Georgia,serif;font-size:1.18em;font-style:italic;font-weight:400;line-height:1.12;letter-spacing:-.025em;text-transform:none;color:#009fc7}
+.personal.personal.personal :global(h2){font-family:'LG Bureau Serif',Georgia,serif;font-size:clamp(30px,3.2vw,44px);font-weight:400;line-height:1.14;letter-spacing:-.025em}
+.personal.personal.personal :global(h3),.personal.personal.personal :global(h4){font-family:'LG Bureau Sans',Arial,sans-serif;font-weight:700;line-height:1.2;letter-spacing:-.025em}
+.personal.personal.personal :global(img){border-radius:0;filter:none}
+.personal.personal.personal :global(:is(button,input,textarea,select)){font-family:'LG Bureau Sans',Arial,sans-serif;border-radius:0}
+.personal.personal.personal :global(:is(input,textarea,select)){background:#fff;color:#111;border-color:#aaa;font-size:16px;max-width:100%}
+.personal.personal.personal :global(.lg-btn){border-radius:0;font-size:14px;min-height:44px;font-weight:500;letter-spacing:0;text-transform:none}
+.personal.personal.personal :global(:is(a,button,input,textarea,select,summary)):focus-visible{outline:2px solid #00758f;outline-offset:4px}
+.account.account :global(.account-page){background:#fff;color:#111}
+.account.account :global(.account-intro){font-size:16px;color:#555;font-weight:400}
+.account.account :global(.account-panel),.account.account :global(.account-settings){background:#f4f5f5;border:1px solid #ddd;border-radius:0;box-shadow:none}
+.account.account :global(.account-name){border-top:3px solid #009fc7}
+.account.account :global(.account-gallery){background:#fff}
+.account.account :global(.profile-shortcuts>a){background:#fff;border:1px solid #ddd;border-top:2px solid #009fc7;border-radius:0}
+.account.account :global(.profile-shortcuts>a:hover){background:#f3fcff}
+.account.account :global(.profile-shortcuts strong){font-weight:700;color:#111}
+.account.account :global(.profile-shortcuts a>span:last-child){color:#555;font-size:14px}
+.account.account :global(.account-page .lg-btn){color:#111;border-color:#aaa;background:#fff}
+.account.account :global(.account-page .lg-btn--dark),.account.account :global(button[type=submit]){background:#009fc7;border-color:#009fc7;color:#111}
+.dark.dark{--lg-blue:#111;--lg-ivory:#fff;--lg-sky:#82def2;--lg-navy-deep:#0b0b0b;--lg-navy-surface:#191919;--lg-dark-copy:#ccc;background:#111;color:#fff}
+.dark.dark :global(.trip-page),.dark.dark :global(main.lg-dark){background:#111;color:#fff}
+.dark.dark :global(.lg-kicker){color:#82def2}
+.dark.dark :global(.trip-hero>div>p:last-child),.dark.dark :global(.trip-heading p:not(.lg-kicker)){color:#ccc;font-weight:400;font-size:16px}
+.dark.dark :global(.trip-hero aside),.dark.dark :global(.trip-planner),.dark.dark :global(.trip-settings),.dark.dark :global(.trip-slot),.dark.dark :global(.trip-pool),.dark.dark :global(.trip-empty){background:#191919;color:#fff;border:1px solid #555;border-radius:0}
+.dark.dark :global(.trip-hero aside>span),.dark.dark :global(.trip-hero aside>p:not(.lg-kicker)),.dark.dark :global(.trip-base),.dark.dark :global(.trip-settings form>p),.dark.dark :global(.trip-empty p),.dark.dark :global(.trip-footer){color:#ccc}
+.dark.dark :global(.trip-navigation a),.dark.dark :global(.trip-days button){background:#191919;color:#fff;border:1px solid #777;border-radius:0}
+.dark.dark :global(.trip-days button[aria-pressed=true]){background:#009fc7;color:#111;border-color:#009fc7}
+.dark.dark :global(.trip-page .lg-btn){background:#191919;color:#fff;border-color:#777}
+.dark.dark :global(.trip-page .lg-btn--accent),.dark.dark :global(.trip-page .lg-btn--dark){background:#009fc7;color:#111;border-color:#009fc7}
+.dark.dark :global(.trip-place-card),.dark.dark :global(.trip-home-card){background:#191919;color:#fff;border-color:#555;border-radius:0}
+.dark.dark :global(.trip-place-grid article),.dark.dark :global(.trip-home-grid article){border-radius:0}
+.dark.dark :global(.trip-info){background:#191919;color:#fff;border-color:#777;border-radius:0}
+.dark.dark :global(.trip-warning){border-radius:0}
+.dark.dark :global(.trip-empty-small),.dark.dark :global(.trip-loading){color:#ccc}
+.dark.dark :global(.lg-blue-rule){background:#009fc7}
+.dark.dark :global(.bg-white .lg-kicker){color:#00758f}
+.dark.dark :global(.lg-btn--accent){background:#009fc7;color:#111;border-color:#009fc7}
+.dark.dark :global(:is(a,button,input,textarea,select,summary)):focus-visible{outline-color:#82def2}
+.dark.dark :global(.bg-white :is(a,button,input,textarea,select,summary)):focus-visible{outline-color:#00758f}
+@media(max-width:600px){.personal.personal.personal :global(h1){font-size:clamp(36px,9vw,54px)}.personal.personal.personal :global(h2){font-size:32px}}
+
+.dark.dark :global(.trip-place-grid article),.dark.dark :global(.trip-home-grid article),.dark.dark :global(.trip-events){background:#191919;color:#fff;border-color:#555;border-radius:0}
+.dark.dark :global(.trip-pool li){background:#111;border-color:#555;border-radius:0}
+.dark.dark :global(.trip-map){background:#fff;color:#111;border:1px solid #ddd;border-radius:0}
+.dark.dark :global(.trip-map .lg-kicker){color:#00758f}
+.dark.dark :global(.trip-map button[aria-pressed=true]){background:#009fc7;color:#111}
+.dark.dark :global(.trip-map :is(a,button)):focus-visible{outline-color:#00758f}
