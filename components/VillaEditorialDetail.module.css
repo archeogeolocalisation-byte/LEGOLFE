@@ -42,7 +42,7 @@
 .amenities h3,.reasons h4,.reasonsTitle,.capacity dd{font-weight:700}
 .example{border-color:#009fc7}
 .exampleCard{background:#111;color:#fff;border-color:#555;border-top-color:#009fc7}
-.exampleCard h2{color:#fff;font-weight:700}.exampleCard>p:not(:first-child),.exampleCard .note{color:#ccc}
+.page.page .exampleCard h2{color:#fff;font-weight:700}.exampleCard>p:not(:first-child),.exampleCard .note{color:#ccc}
 .exampleCard .price{border-color:#555}
 .exampleCard a{color:#82def2}.exampleCard a:focus-visible{outline:2px solid #82def2;outline-offset:4px}
 @media(max-width:600px){.hero h1{font-size:clamp(36px,9vw,54px)}}
