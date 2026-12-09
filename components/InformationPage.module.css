@@ -23,3 +23,6 @@
 .cta{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;min-height:46px;padding:12px 18px;background:var(--lg-blue);color:#fff;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;}
 .page a:focus-visible{outline:3px solid var(--lg-blue);outline-offset:5px;}
 @media(min-width:800px){.hero{grid-template-columns:1.5fr .8fr;align-items:stretch;gap:60px;padding-top:48px;padding-bottom:50px;}.cards{grid-template-columns:repeat(3,minmax(0,1fr));}.section{grid-template-columns:.8fr 1.4fr;gap:50px;}.visual{padding:32px;}}
+
+/* Sitewide editorial finish for Contact and About. */
+.page.page{background:#fff;color:#111}.kicker{color:#00758f;font-size:12px;font-weight:500}.intro,.note{color:#555;font-weight:400}.visual{background:#111;color:#fff;border-color:#444}.visual small{color:#ccc}.visual>p{font-family:'LG Bureau Serif',Georgia,serif;font-weight:400}.email{color:#00758f;font-weight:600}

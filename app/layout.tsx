@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import { siteOrigin } from "../lib/seo";
 import SiteIdentity from "../components/SiteIdentity";
 import GlobalFooter from "../components/GlobalFooter";
+import SiteDesign from "../components/SiteDesign";
 import DocumentLanguage from "../components/DocumentLanguage";
 import "./globals.css";
 export const metadata: Metadata = {
@@ -14,5 +15,5 @@ export const metadata: Metadata = {
 };
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const locale = (await headers()).get("x-le-golfe-locale") === "fr" ? "fr" : "en";
-  return <html lang={locale}><body><SiteIdentity/><DocumentLanguage/>{children}<GlobalFooter initialLocale={locale}/></body></html>;
+  return <html lang={locale}><body><SiteIdentity/><DocumentLanguage/><SiteDesign>{children}</SiteDesign><GlobalFooter initialLocale={locale}/></body></html>;
 }

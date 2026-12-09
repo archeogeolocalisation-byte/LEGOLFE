@@ -1,0 +1,29 @@
+/* Finish secondary routes; dedicated page themes remain authoritative. */
+.remaining.remaining{background:#fff;color:#111;font-family:'LG Bureau Sans',Arial,sans-serif}
+.remaining.remaining :global(main){background:#fff;color:#111}
+.remaining.remaining.remaining :global(h1){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:clamp(42px,5.3vw,74px);font-weight:600;line-height:1.13;letter-spacing:-.055em;overflow-wrap:anywhere}
+.remaining.remaining.remaining :global(h1 em),.remaining.remaining.remaining :global(h1 .lg-accent){font-family:'LG Bureau Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:1.15em;color:#009fc7;line-height:1.12;text-transform:none}
+.remaining.remaining.remaining :global(h2){font-family:'LG Bureau Serif',Georgia,serif;font-size:clamp(30px,3.2vw,44px);font-weight:400;line-height:1.15;letter-spacing:-.025em;text-transform:none}
+.remaining.remaining.remaining :global(h3:not(.lg-kicker)),.remaining.remaining.remaining :global(h4),.remaining.remaining.remaining :global(h2:has(a)){font-family:'LG Bureau Sans',Arial,sans-serif;font-weight:700;line-height:1.2;letter-spacing:-.025em}
+.remaining.remaining.remaining :global(img),.remaining.remaining.remaining :global(.lg-image){filter:none;border-radius:0}
+.remaining.remaining.remaining :global(:is(button,input,textarea,select)){font-family:'LG Bureau Sans',Arial,sans-serif;border-radius:0}
+.remaining.remaining.remaining :global(:is(input:not([type=checkbox]):not([type=radio]),textarea,select)){font-size:16px;background:#fff;color:#111;border-color:#aaa;max-width:100%}
+.remaining.remaining.remaining :global(.lg-btn){font-size:14px;font-weight:500;min-height:44px;border-radius:0;letter-spacing:0;text-transform:none}
+.remaining.remaining.remaining :global(.lg-btn--dark),.remaining.remaining.remaining :global(button[type=submit]),.remaining.remaining.remaining :global(a[class~="bg-[var(--lg-blue)]"]){background:#009fc7;border-color:#009fc7;color:#111}
+.remaining.remaining.remaining :global([class~="text-[var(--lg-blue)]"]){color:#00758f}
+.remaining.remaining.remaining :global(.lg-dark),.remaining.remaining.remaining :global(section[class~="bg-[var(--lg-blue)]"]){background:#111;color:#fff}
+.remaining.remaining.remaining :global(.lg-dark .lg-kicker),.remaining.remaining.remaining :global(.bg-black .lg-kicker),.remaining.remaining.remaining :global(section[class~="bg-[var(--lg-blue)]"] .lg-kicker){color:#82def2}
+.remaining.remaining.remaining :global(.lg-dark .lg-btn),.remaining.remaining.remaining :global(.bg-black .lg-btn){background:#009fc7;color:#111;border-color:#009fc7}
+.remaining.remaining.remaining :global(.lg-quote-box),.remaining.remaining.remaining :global(.host-empty),.remaining.remaining.remaining :global(.host-toolbar),.remaining.remaining.remaining :global(.member-contributions){background:#f4f5f5;color:#111;border-color:#ddd;border-radius:0;box-shadow:none}
+.remaining.remaining.remaining :global(.host-panel),.remaining.remaining.remaining :global(.host-listing-card),.remaining.remaining.remaining :global(.member-identity){background:#fff;color:#111;border:1px solid #ddd;border-radius:0;box-shadow:none}
+.remaining.remaining.remaining :global(.profile-shortcuts>a){background:#fff;color:#111;border:1px solid #ddd;border-top:2px solid #009fc7;border-radius:0}
+.remaining.remaining.remaining :global(.profile-shortcuts a>span:last-child){color:#555}
+.remaining.remaining.remaining :global(.editor-input){background:#fff;color:#111;border-color:#aaa;border-radius:0}
+.remaining.remaining.remaining :global(.lg-kicker){font-size:12px;line-height:1.5;font-weight:500;letter-spacing:.1em}
+.remaining.remaining.remaining :global(.lg-blue-rule){background:#009fc7}
+.remaining.remaining.remaining :global(.place-card),.remaining.remaining.remaining :global(.villa-card),.remaining.remaining.remaining :global(.guide-library-card){border-radius:0;box-shadow:none;background:#fff;border-color:#ddd}
+.remaining.remaining.remaining :global(:is(a,button,input,textarea,select,summary)):focus-visible{outline:2px solid #00758f;outline-offset:4px}
+.remaining.remaining.remaining :global(.lg-dark :is(a,button)):focus-visible,.remaining.remaining.remaining :global(.bg-black :is(a,button)):focus-visible{outline-color:#82def2}
+@media(max-width:600px){.remaining.remaining.remaining :global(h1){font-size:clamp(36px,9vw,54px)}.remaining.remaining.remaining :global(h2){font-size:32px}}
+.remaining.remaining.remaining :global(button[aria-pressed=true]),.remaining.remaining.remaining :global(button[class~="bg-[var(--lg-blue)]"]){background:#009fc7;color:#111;border-color:#009fc7}
+.remaining.remaining.remaining :global(.lg-dark [class~="text-[var(--lg-blue)]"]){color:#82def2}
