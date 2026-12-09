@@ -11,7 +11,7 @@
 .detail.detail.detail :global(.lg-blue-rule){background:#009fc7}
 .detail.detail.detail :global([class~="bg-[#f7f7f4]"]),.detail.detail.detail :global([class~="bg-[#f7f6f2]"]),.detail.detail.detail :global([class~="bg-[#edf4f6]"]){background:#f4f5f5}
 .detail.detail.detail :global(.lg-btn--dark){background:#009fc7;border-color:#009fc7;color:#111}
-.detail.detail.detail :global(.lg-kicker){font-size:12px;line-height:1.5;font-weight:500;letter-spacing:.1em;color:#00758f}
+.detail.detail.detail :global(.lg-kicker){font-size:12px;line-height:1.5;font-weight:500;letter-spacing:.1em;color:inherit}
 .detail.detail.detail :global(.bg-black .lg-kicker),.detail.detail.detail :global(.lg-dark .lg-kicker){color:#82def2}
 .detail.detail.detail :global(.bg-black .lg-btn),.detail.detail.detail :global(.lg-dark .lg-btn){background:#009fc7;border-color:#009fc7;color:#111}
 .detail.detail.detail :global(.place-card),.detail.detail.detail :global(.guide-library-card){border-radius:0;background:#fff;box-shadow:none;border:0;border-bottom:1px solid #ddd}
