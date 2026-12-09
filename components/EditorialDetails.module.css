@@ -1,0 +1,28 @@
+.detail.detail{background:#fff;color:#111;font-family:'LG Bureau Sans',Arial,sans-serif}
+.detail.detail.detail :global(main){background:#fff;color:#111}
+.detail.detail.detail :global(h1){font-family:'LG Bureau Sans',Arial,sans-serif;font-size:clamp(42px,5.3vw,74px);font-weight:600;line-height:1.13;letter-spacing:-.055em;overflow-wrap:anywhere}
+.detail.detail.detail :global(h1 .lg-accent),.detail.detail.detail :global(h1 em){font-family:'LG Bureau Serif',Georgia,serif;font-size:1.15em;font-style:italic;font-weight:400;line-height:1.12;letter-spacing:-.025em;text-transform:none;color:#009fc7}
+.detail.detail.detail :global(h2){font-family:'LG Bureau Serif',Georgia,serif;font-weight:400;font-size:clamp(30px,3.3vw,46px);line-height:1.14;letter-spacing:-.025em;text-transform:none}
+.detail.detail.detail :global(h3:not(.lg-kicker)),.detail.detail.detail :global(h4),.detail.detail.detail :global(h2:has(a)){font-family:'LG Bureau Sans',Arial,sans-serif;font-weight:700;line-height:1.2;letter-spacing:-.025em;text-transform:none}
+.detail.detail.detail :global(h3:not(.lg-kicker)){font-size:clamp(22px,2.4vw,30px)}
+.detail.detail.detail :global(img),.detail.detail.detail :global(.lg-image){border-radius:0;filter:none}
+.detail.detail.detail :global(.lg-image){box-shadow:none}
+.detail.detail.detail :global(.lg-quote-box){background:#f4f5f5;color:#111;border-top:2px solid #009fc7;border-radius:0}
+.detail.detail.detail :global(.lg-blue-rule){background:#009fc7}
+.detail.detail.detail :global([class~="bg-[#f7f7f4]"]),.detail.detail.detail :global([class~="bg-[#f7f6f2]"]),.detail.detail.detail :global([class~="bg-[#edf4f6]"]){background:#f4f5f5}
+.detail.detail.detail :global(.lg-btn--dark){background:#009fc7;border-color:#009fc7;color:#111}
+.detail.detail.detail :global(.lg-kicker){font-size:12px;line-height:1.5;font-weight:500;letter-spacing:.1em;color:#00758f}
+.detail.detail.detail :global(.bg-black .lg-kicker),.detail.detail.detail :global(.lg-dark .lg-kicker){color:#82def2}
+.detail.detail.detail :global(.bg-black .lg-btn),.detail.detail.detail :global(.lg-dark .lg-btn){background:#009fc7;border-color:#009fc7;color:#111}
+.detail.detail.detail :global(.place-card),.detail.detail.detail :global(.guide-library-card){border-radius:0;background:#fff;box-shadow:none;border:0;border-bottom:1px solid #ddd}
+.detail.detail.detail :global(.guide-library-card-copy){background:#fff;padding-inline:0}
+.detail.detail.detail :global(.guide-library-card-copy h3){font-size:28px;font-weight:700}
+.detail.detail.detail :global(button),.detail.detail.detail :global(input),.detail.detail.detail :global(select){font-family:'LG Bureau Sans',Arial,sans-serif;border-radius:0}
+.detail.detail.detail :global(:is(a,button,input,select,summary)):focus-visible{outline:2px solid #00758f;outline-offset:4px}
+.detail.detail.detail :global(.bg-black :is(a,button)):focus-visible,.detail.detail.detail :global(.lg-dark :is(a,button)):focus-visible{outline-color:#82def2}
+@media(max-width:600px){.detail.detail.detail :global(h1){font-size:clamp(36px,9vw,54px)}.detail.detail.detail :global(h2){font-size:34px}.detail.detail.detail :global(h3:not(.lg-kicker)){font-size:25px}}
+
+.detail.detail.detail :global(.lg-dark),.detail.detail.detail :global(section[class~="bg-[var(--lg-blue)]"]){background:#111;color:#fff}
+.detail.detail.detail :global(section[class~="bg-[var(--lg-blue)]"] .lg-kicker){color:#82def2}
+.detail.detail.detail :global(a[class~="bg-[var(--lg-blue)]"]){background:#009fc7;color:#111}
+.detail.detail.detail :global(section[class~="bg-[var(--lg-blue)]"] :is(a,button)):focus-visible{outline-color:#82def2}
