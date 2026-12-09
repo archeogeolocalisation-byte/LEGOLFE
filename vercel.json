@@ -43,7 +43,8 @@
       "design/local-paper-blue": false,
       "design/stay-villas-azure": false,
       "design/place-guide-details-azure": false,
-      "design/personal-pages-azure": false
+      "design/personal-pages-azure": false,
+      "design/sitewide-azure": false
     }
   }
 }
