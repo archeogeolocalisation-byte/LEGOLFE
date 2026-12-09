@@ -145,3 +145,12 @@
 :global(body):has(.pilot)>:global(footer a[aria-label="LE GOLFE — Saint-Tropez"] img){width:270px;height:90px}
 @media(max-width:900px){.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"]),.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"] img){width:170px;height:57px}}
 @media(max-width:600px){.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"]),.pilot :global(.site-header--navy a[aria-label="LE GOLFE — Saint-Tropez"] img){width:130px;height:44px}}
+.pilot.pilot :global(.home-hero.home-hero-background){display:block;width:100%;max-width:none;padding:0;border:0}
+.pilot.pilot :global(.home-hero-background h1.lg-menu-title){color:#fff}
+.pilot.pilot :global(.home-hero-background h1 em){color:#82def2}
+.pilot.pilot :global(.home-hero-background .home-hero-copy>.lg-kicker){color:#82def2}
+.pilot.pilot :global(.home-hero-background .home-hero-copy>p:not(.lg-kicker)){color:#fff;max-width:58ch}
+.pilot.pilot :global(.home-hero-background .home-hero-note){color:#ddd}
+.pilot.pilot :global(.home-hero-background .home-hero-actions .lg-btn){background:transparent;color:#fff;border-color:#ddd}
+.pilot.pilot :global(.home-hero-background .home-hero-actions .home-primary){background:#009fc7;color:#111;border-color:#009fc7}
+.pilot.pilot :global(.home-hero-background .home-hero-actions .lg-btn:hover){background:#fff;color:#111;border-color:#fff}

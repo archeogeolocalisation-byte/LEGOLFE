@@ -25,3 +25,23 @@
 @media(max-width:900px){.viewport{aspect-ratio:16/9}.caption h2{font-size:48px}.credit{min-height:0}}
 @media(max-width:600px){.viewport{aspect-ratio:16/10}.caption{bottom:24px;left:24px;right:24px}.caption h2{font-size:40px}.caption>span{margin-top:14px}.controls{gap:12px;padding-top:8px}.credit{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.track,.arrows button{transition:none}}
+/* The homepage copy occupies normal flow above the full-width photo track. */
+.hero.hero{position:relative;background:#111;color:#fff}
+.hero .viewport{min-height:640px;aspect-ratio:auto;display:flex;align-items:center;background:#111}
+.hero .track{position:absolute;inset:0;height:100%}
+.hero .imageLink::after{inset:0;background:linear-gradient(90deg,rgba(0,0,0,.84),rgba(0,0,0,.72) 56%,rgba(0,0,0,.28))}
+.overlay{position:relative;z-index:2;width:min(100%,1360px);margin-inline:auto;padding:64px 48px 112px;pointer-events:none}
+.overlay>div{max-width:680px;pointer-events:auto}
+.hero .caption{left:auto;right:48px;bottom:140px;width:230px;padding:18px;background:rgba(0,0,0,.72)}
+.hero .caption h2{font-size:30px}
+.hero .caption>span{margin-top:12px}
+.hero .controls{position:absolute;z-index:3;right:48px;bottom:48px;width:300px;padding:4px 12px;background:rgba(0,0,0,.8)}
+.hero .count{color:#fff}
+.hero .dots span{background:#bbb}
+.hero .dots button[aria-current=true] span{background:#82def2}
+.hero .arrows button{background:transparent;border-color:#aaa;color:#fff}
+.hero .arrows button:hover{background:#009fc7;color:#111;border-color:#009fc7}
+.hero .credit{position:absolute;z-index:3;right:48px;bottom:12px;max-width:45%;min-height:0;color:#ddd;margin:0;font-size:11px}
+.hero :is(a,button):focus-visible{outline-color:#82def2}
+@media(max-width:1050px){.hero .caption{display:none}.overlay>div{max-width:640px}}
+@media(max-width:600px){.hero .viewport{min-height:640px}.hero .imageLink::after{background:rgba(0,0,0,.76)}.overlay{padding:42px 20px 150px}.hero .controls{right:20px;left:20px;bottom:58px;width:auto}.hero .credit{right:20px;left:20px;bottom:14px;max-width:none}.hero .arrows button{min-width:44px}}

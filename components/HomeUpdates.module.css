@@ -1,0 +1,14 @@
+/* Deliberately stronger than the older .home-journal global overrides. */
+.band.band.band{background:#111;color:#fff;border-color:#444}
+.band.band.band :global(.home-update-panel){background:transparent;color:#fff;border:0;border-top:1px solid #555;border-radius:0}
+.band.band.band :global(.home-update-panel h2),.band.band.band :global(.home-update-panel h3){color:#fff}
+.band.band.band :global(.home-update-panel header>p),.band.band.band :global(.home-update-panel li p){color:#ccc}
+.band.band.band :global(.home-update-panel time),.band.band.band :global(.home-update-panel header>div>span){color:#bbb}
+.band.band.band :global(.lg-kicker){color:#82def2}
+.band.band.band :global(.home-update-panel ul),.band.band.band :global(.home-update-panel li){border-color:#444}
+.band.band.band :global(.home-update-panel>nav a),.band.band.band :global(.home-update-panel>a:last-child){background:transparent;color:#fff;border:1px solid #777;border-radius:0}
+.band.band.band :global(.home-update-panel>nav a:hover),.band.band.band :global(.home-update-panel>a:last-child:hover){background:#009fc7;color:#111;border-color:#009fc7}
+.band.band.band :global(.home-update-panel li a>div[aria-hidden=true]){background:#009fc7;color:#111}
+.band.band.band :global(.home-update-panel li a>div:first-child:not([aria-hidden])>span){border-color:#777;color:#ccc}
+.band.band.band :global(.home-update-panel a:hover h3){color:#82def2}
+.band.band.band :global(a:focus-visible){outline:2px solid #82def2;outline-offset:4px}

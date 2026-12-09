@@ -44,7 +44,8 @@
       "design/stay-villas-azure": false,
       "design/place-guide-details-azure": false,
       "design/personal-pages-azure": false,
-      "design/sitewide-azure": false
+      "design/sitewide-azure": false,
+      "fix/home-hero-news-contrast": false
     }
   }
 }
