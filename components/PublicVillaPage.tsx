@@ -11,15 +11,14 @@ import { pageMetadata, absoluteUrl, siteOrigin } from "../lib/seo";
 import { parisIsoDay } from "../lib/localCalendar";
 import { villaHref } from "../lib/villaPaths";
 import { villaDescriptionEn } from "../data/staySelections";
+import { villaSeo } from "../lib/villaSeo";
 import type { Locale } from "../lib/i18n";
 
 export async function villaMetadata(id: string, locale: Locale) {
   const villa = await getPublicVilla(id);
   if (!villa) notFound();
-  const fr = locale === "fr";
   const metadata = pageMetadata({
-    title: fr ? `${villa.name} à ${villa.location} · Villa ${villa.bedrooms} chambres` : `${villa.name} in ${villa.location} · ${villa.bedrooms}-bedroom villa`,
-    description: fr ? villa.description : villa.descriptionEn || villaDescriptionEn[id] || villa.description,
+    ...villaSeo(villa, locale),
     path: villaHref(id, locale), locale, bilingual: false, image: villa.photos[0],
   });
   return { ...metadata, ...(!villa.live?{robots:{index:false,follow:true}}:{}), alternates: siteOrigin() ? {

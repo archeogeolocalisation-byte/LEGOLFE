@@ -42,7 +42,7 @@ export default async function Page({params,searchParams}:Props){
 
 export async function generateMetadata({params,searchParams}:Props) {
  const { locale } = await params; if (!isLocale(locale)) notFound();
- const metadata=pageMetadata({ title: locale === "fr" ? "Explorer le Golfe de Saint-Tropez : bonnes adresses et activités" : "Explore the Golfe de Saint-Tropez: places and activities", description: locale === "fr" ? "Restaurants, plages, activités, bars et services : découvrez les adresses du Golfe de Saint-Tropez selon vos envies." : "Discover restaurants, beaches, activities, bars and useful services around the Golfe de Saint-Tropez.", path: `/${locale}/explore`, locale });
+ const metadata=pageMetadata({ title: locale === "fr" ? "Golfe de Saint-Tropez : plages, restaurants et activités" : "Explore the Golfe de Saint-Tropez: places and activities", description: locale === "fr" ? "Où aller dans le Golfe de Saint-Tropez ? Découvrez plages, restaurants, balades, patrimoine et services, avec une recherche par commune et par envie." : "Find beaches, restaurants, walks, heritage sites and useful services in the Golfe de Saint-Tropez. Search local addresses by town and by what you want to do.", path: `/${locale}/explore`, locale });
  // Search and filter combinations are useful navigation, not separate landing pages.
  if(hasExploreParameters(await searchParams??{}))metadata.robots={index:false,follow:true};
  return metadata;

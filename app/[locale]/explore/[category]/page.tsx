@@ -1,5 +1,6 @@
 import {isExploreAddress,matchesExploreFilter} from "../../../../lib/exploreFilters";
 import { pageMetadata } from "../../../../lib/seo";
+import { categorySeo } from "../../../../lib/categorySeo";
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import SiteHeader from "../../../../components/SiteHeader";
@@ -9,7 +10,7 @@ import {categoryFR,isLocale,ui} from "../../../../lib/i18n";
 
 export default async function Page({params}:{params:Promise<{locale:string;category:string}>}){
  const {locale:l,category:id}=await params;if(!isLocale(l))notFound();const c=getCategory(id);if(!c)notFound();
- const name=id==="places"?(l==="fr"?"Patrimoine":"Heritage"):(l==="fr"?categoryFR[id].name:c.name),desc=id==="places"?(l==="fr"?"Sites et monuments à découvrir dans le Golfe.":"Sites and monuments to discover around the Golfe."):(l==="fr"?categoryFR[id].description:c.description);const list=places.filter(isExploreAddress).filter(p=>matchesExploreFilter(p,id as Parameters<typeof matchesExploreFilter>[1]));
+ const name=id==="places"?(l==="fr"?"Patrimoine":"Heritage"):(l==="fr"?categoryFR[id].name:c.name),desc=categorySeo(c.id,l).description;const list=places.filter(isExploreAddress).filter(p=>matchesExploreFilter(p,id as Parameters<typeof matchesExploreFilter>[1]));
  return <main className="min-h-screen bg-white text-black"><SiteHeader locale={l} path={`/explore/${id}`}/>
   <section className="lg-shell pb-20 pt-10 md:pb-28 md:pt-16">
    <Link href={`/${l}/explore`} className="text-[10px] font-black uppercase tracking-[.14em]">← {ui[l].backGuide}</Link>
@@ -25,5 +26,5 @@ export default async function Page({params}:{params:Promise<{locale:string;categ
 
 export async function generateMetadata({params}:{params:Promise<{locale:string;category:string}>}) {
  const {locale,category}=await params; if(!isLocale(locale))notFound();const c=getCategory(category);if(!c)notFound();
- return pageMetadata({title:`${category==="places"?(locale==="fr"?"Patrimoine":"Heritage"):(locale === "fr" ? categoryFR[category].name : c.name)} · Golfe de Saint-Tropez`,description:category==="places"?(locale==="fr"?"Sites et monuments à découvrir dans le Golfe.":"Sites and monuments around the Golfe."):(locale === "fr" ? categoryFR[category].description : c.description),path:`/${locale}/explore/${category}`,locale});
+ return pageMetadata({...categorySeo(c.id,locale),path:`/${locale}/explore/${category}`,locale});
 }

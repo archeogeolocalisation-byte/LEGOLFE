@@ -16,11 +16,13 @@ try {
  assert.equal(siteOrigin(), 'https://www.legolfe.com');
  const metadata = pageMetadata({ title: 'Guide', description: 'Guide', path: '/fr/guides', locale: 'fr' });
  assert.equal(metadata.robots.index, true);
+ assert.equal(metadata.robots['max-image-preview'], 'large');
  assert.equal(metadata.alternates.canonical, 'https://www.legolfe.com/fr/guides');
  assert.equal(metadata.alternates.languages.en, 'https://www.legolfe.com/en/guides');
  assert.equal(robots().sitemap, 'https://www.legolfe.com/sitemap.xml');
  assert.notEqual(robots().rules.disallow, '/');
  assert.equal(privateMetadata.robots.index, false);
+ assert.equal(privateMetadata.robots['max-image-preview'], undefined);
  process.env.NEXT_PUBLIC_SITE_URL = 'https://www.legolfe.com';
  process.env.VERCEL_ENV = 'preview';
  assert.equal(siteOrigin(), undefined);
