@@ -37,7 +37,7 @@ export function pageMetadata({ title, description, path, locale = "en", image, b
   return {
     title: { absolute: fullTitle }, description,
     alternates: bilingual ? localizedAlternates(path) : url ? { canonical: url } : undefined,
-    robots: { index: !!siteOrigin(), follow: true },
+    robots: { index: !!siteOrigin(), follow: true, 'max-image-preview': 'large' },
     openGraph: { type: "website", title: fullTitle, description, siteName: "LE GOLFE", url,
       locale: locale === "fr" ? "fr_FR" : "en_GB", alternateLocale: bilingual ? [locale === "fr" ? "en_GB" : "fr_FR"] : [], images },
     twitter: { card: src ? "summary_large_image" : "summary", title: fullTitle, description, images: src ? [src] : [] },

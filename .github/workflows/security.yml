@@ -51,6 +51,8 @@ jobs:
           node scripts/test-villa-collections-db.mjs
       - name: Check place content, hiking routes and SEO
         run: |
+          node scripts/test-seo.cjs
+          node scripts/test-search-metadata.cjs
           node scripts/test-san-peire-routes.cjs
           node scripts/test-hiking-routes.cjs
           node scripts/test-event-structured-data.cjs

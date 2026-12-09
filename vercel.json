@@ -45,7 +45,8 @@
       "design/place-guide-details-azure": false,
       "design/personal-pages-azure": false,
       "design/sitewide-azure": false,
-      "fix/home-hero-news-contrast": false
+      "fix/home-hero-news-contrast": false,
+      "fix/seo-search-metadata": false
     }
   }
 }
